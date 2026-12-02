@@ -2,222 +2,173 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Trofim Agarkov</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- IMPORTANT: absolute path so it works on all pages -->
+  <title>Trofim Agarkov | PhD Candidate in Economics, University of Glasgow</title>
+  <meta name="description" content="Trofim Agarkov is a PhD candidate in Economics at the University of Glasgow working on the economics of education, labour economics and applied econometrics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="/site.js" defer></script>
 </head>
-
 <body>
 
-<header>
-  <div class="site-title">
-    <a href="/">Trofim Agarkov</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-name" href="/">Trofim Agarkov</a>
+    <nav class="site-nav">
+      <a href="/" class="active">Home</a>
+      <a href="/research/">Research</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/Trofim_Agarkov_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
-
-  <nav>
-    <a href="/">Home</a>
-    <a href="/research/">Research</a>
-    <a href="/teaching/">Teaching</a>
-    <a href="/Trofim_Agarkov_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
-  </nav>
 </header>
 
-<div class="page-wrapper">
+<main>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <img src="/Trofim_Agarkov.jpg" alt="Trofim Agarkov" class="profile-photo">
+  <!-- ===================== PROFILE ===================== -->
+  <section class="profile">
+    <img src="/headshot.jpg" alt="Trofim Agarkov" class="profile-photo">
+    <div class="profile-text">
+      <!-- DRAFT BIO: rewrite in your own words -->
+      <p>
+        I am a PhD candidate in Economics at the Adam Smith Business School, University of Glasgow.
+        I study how the timing and structure of educational decisions, such as when students enter
+        university and how they apply, shape their later careers. I also develop econometric tools for
+        causal mediation analysis when the channel is categorical, such as occupation or sector.
+      </p>
+      <p>
+        Advisors:
+        <a href="https://www.gla.ac.uk/schools/business/staff/anwenzhang/">Anwen Zhang</a>,
+        <a href="https://www.smontoyablandon.com/">Santiago Montoya-Blandón</a> and
+        <a href="https://www.gla.ac.uk/schools/business/staff/tanyawilson/">Tanya Wilson</a>.
+      </p>
+      <!-- JOB MARKET LINE: uncomment when the time comes
+      <p><strong>I am on the 2027–28 job market.</strong></p>
+      -->
+      <div class="profile-links">
+        <a href="mailto:trofim.agarkov@glasgow.ac.uk">trofim.agarkov@glasgow.ac.uk</a>
+        <a href="/Trofim_Agarkov_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="https://www.linkedin.com/in/trofimagarkov/">LinkedIn</a>
+        <a href="https://github.com/trofimagarkov">GitHub</a>
+        <!-- <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a> -->
+      </div>
+    </div>
+  </section>
 
-    <h2>Trofim Agarkov</h2>
+  <!-- ===================== WORKING PAPERS ===================== -->
+  <div class="section-label">Working papers</div>
 
-    <p class="bio">
-      PhD Student in Economics<br>
-      University of Glasgow
-    </p>
-
-<p class="sidebar-link">
-  <i class="fa-solid fa-envelope sidebar-icon"></i>
-  <a href="mailto:Trofim.Agarkov@glasgow.ac.uk">Email</a>
-</p>
-
-<p class="sidebar-copy-line">
-  <button class="copy-email-button" onclick="copyEmail()">
-    [click to copy email address]
-  </button>
-</p>
-
-    <p class="sidebar-link">
-      <i class="fa-brands fa-linkedin sidebar-icon"></i>
-      <a href="https://www.linkedin.com/in/trofimagarkov/">LinkedIn</a>
-    </p>
-
-    <p class="sidebar-link">
-      <i class="fa-brands fa-telegram sidebar-icon"></i>
-      <a href="https://t.me/trofimagarkov">Telegram</a>
-    </p>
-
-    <p class="sidebar-link">
-      <i class="fa-solid fa-link sidebar-icon"></i>
-      <a href="https://www.trofimagarkov.com">Website</a>
-    </p>
-
-  </aside>
-
-  <!-- MAIN CONTENT -->
-  <main class="content">
-    
-<h1>Welcome!</h1>
-
-<p>
-  I am a PhD student in Economics at the Adam Smith Business School,
-  University of Glasgow. I conduct research under the supervision of
-  <a href="https://www.gla.ac.uk/schools/business/staff/anwenzhang/">Anwen Zhang</a>,
-  <a href="https://www.gla.ac.uk/schools/business/staff/santiagomontoyablandon/">Santiago Montoya-Blandon</a>,
-  and
-  <a href="https://www.gla.ac.uk/schools/business/staff/tanyawilson/">Tanya Wilson</a>.
-  Please see my featured projects below and visit my
-<a href="https://www.trofimagarkov.com/research/">research page</a>
-for more details.
-</p>
-
-<h1>Research interests</h1>
-
-<ul class="interest-list">
-  <li>Labour Economics</li>
-  <li>Education Economics</li>
-  <li>Applied Econometrics</li>
-</ul>
-
-<h1>Working papers</h1>
-
-<details class="paper-item">
-  <summary>
-    <span class="paper-text">
-      <strong>Exact Parametric Causal Mediation Analysis with a Categorical Mediator</strong>
-      with <a href="https://www.gla.ac.uk/schools/business/staff/santiagomontoyablandon/">Santiago Montoya-Blandon</a>
-    </span>
-
-    <span class="paper-arrow"></span>
-  </summary>
-
-  <div class="paper-abstract">
-    This paper develops a parametric framework for causal mediation analysis with nominal categorical
-mediators, such as occupation, education, or sector. Building on Imai et al. (2010), I derive closed-form 
-expressions for the direct and indirect effects on the natural outcome scale, with the indirect effect
-decomposed additively by mediator category. The paper also clarifies the relationship with inverse odds
-ratio weighting, highlighting its strengths and limitations. Simulations show that the proposed approach
-performs well, especially when treatment-mediator interactions are present.
+  <!-- Paper 1: Gap year -->
+  <div class="paper">
+    <div class="paper-title">The Cost of a Gap Year: Education Delay and Career Outcomes</div>
+    <div class="paper-meta">
+      with <a href="https://www.gla.ac.uk/schools/business/staff/anwenzhang/">Anwen Zhang</a>
+      and <a href="https://www.smontoyablandon.com/">Santiago Montoya-Blandón</a>
+      · Draft available on request
+    </div>
+    <div class="paper-buttons">
+      <!-- <span class="btn btn-jm">Job market paper</span> -->
+      <button class="btn" data-toggle="abs-gapyear" aria-expanded="false">Abstract</button>
+      <!-- <a class="btn" href="/papers/gap-year.pdf">Paper</a> -->
+      <!-- <a class="btn" href="/papers/gap-year-slides.pdf">Slides</a> -->
+      <button class="btn" data-toggle="bib-gapyear" aria-expanded="false">Cite</button>
+    </div>
+    <div class="paper-panel" id="abs-gapyear">
+      This paper examines the association between taking a gap year before higher education and early-career
+      earnings in the UK. Using the Next Steps cohort linked to administrative school records, I compare students
+      who defer university entry with those who enrol immediately, using OLS, matching, and sensitivity analyses.
+      Gap-year participation is associated with lower earnings at ages 25 and 32, though the penalty declines over
+      time. The effects are largest for unplanned and non-labour-market gap years, while labour-market-oriented
+      gap years show little effect. The findings highlight the importance of gap-year type for long-term outcomes.
+    </div>
+    <div class="paper-panel" id="bib-gapyear">
+<pre id="bibtex-gapyear">@unpublished{agarkov2026gapyear,
+  author = {Agarkov, Trofim and Zhang, Anwen and Montoya-Blandón, Santiago},
+  title  = {The Cost of a Gap Year: Education Delay and Career Outcomes},
+  year   = {2026},
+  note   = {Working paper}
+}</pre>
+      <button class="btn" data-copy="bibtex-gapyear" style="margin-top:8px">Copy BibTeX</button><span class="copy-note"></span>
+    </div>
   </div>
-</details>
 
-<details class="paper-item">
-  <summary>
-    <span class="paper-text">
-      <strong>The Cost of a Gap Year: Education Delay and Career Outcomes</strong>
-      with <a href="https://www.gla.ac.uk/schools/business/staff/anwenzhang/">Anwen Zhang</a> 
-      and <a href="https://www.gla.ac.uk/schools/business/staff/santiagomontoyablandon/">Santiago Montoya-Blandon</a>
-    </span>
-
-    <span class="paper-arrow"></span>
-  </summary>
-
-  <div class="paper-abstract">
-    This paper examines the association between taking a gap year before higher education and early-career
-earnings in the UK. Using the Next Steps cohort linked to administrative school records, I compare students
-who defer university entry with those who enrol immediately, using OLS, matching, and sensitivity analyses.
-Gap-year participation is associated with lower earnings at ages 25 and 32, though the penalty declines over
-time. The effects are largest for unplanned and non-labour-market gap years, while labour-market-oriented
-gap years show little effect. The findings highlight the importance of gap-year type for long-term outcomes.
+  <!-- Paper 2: Categorical mediation -->
+  <div class="paper">
+    <div class="paper-title">Exact Parametric Causal Mediation Analysis with a Categorical Mediator</div>
+    <div class="paper-meta">
+      with <a href="https://www.smontoyablandon.com/">Santiago Montoya-Blandón</a>
+      · Draft available on request
+    </div>
+    <div class="paper-buttons">
+      <button class="btn" data-toggle="abs-mediation" aria-expanded="false">Abstract</button>
+      <!-- <a class="btn" href="/papers/categorical-mediation.pdf">Paper</a> -->
+      <!-- <a class="btn" href="https://github.com/trofimagarkov/categorical-mediation">Code</a> -->
+      <button class="btn" data-toggle="bib-mediation" aria-expanded="false">Cite</button>
+    </div>
+    <div class="paper-panel" id="abs-mediation">
+      This paper develops a parametric framework for causal mediation analysis with nominal categorical
+      mediators, such as occupation, education, or sector. Building on Imai et al. (2010), I derive closed-form
+      expressions for the direct and indirect effects on the natural outcome scale, with the indirect effect
+      decomposed additively by mediator category. The paper also clarifies the relationship with inverse odds
+      ratio weighting, highlighting its strengths and limitations. Simulations show that the proposed approach
+      performs well, especially when treatment-mediator interactions are present.
+    </div>
+    <div class="paper-panel" id="bib-mediation">
+<pre id="bibtex-mediation">@unpublished{agarkov2026mediation,
+  author = {Agarkov, Trofim and Montoya-Blandón, Santiago},
+  title  = {Exact Parametric Causal Mediation Analysis with a Categorical Mediator},
+  year   = {2026},
+  note   = {Working paper}
+}</pre>
+      <button class="btn" data-copy="bibtex-mediation" style="margin-top:8px">Copy BibTeX</button><span class="copy-note"></span>
+    </div>
   </div>
-</details>
 
-<h1>Work in progress</h1>
+  <p style="font-size:15px"><a href="/research/">More on my research →</a></p>
 
-<details class="paper-item">
-  <summary>
-    <span class="paper-text">
-      <strong>When Shorter Lists Help: Constrained Sequential School Choice</strong>
-    </span>
+  <!-- ===================== HIDDEN: work in progress (not currently active) =====================
+       Removed from the live site Dec 2026. To restore, move any block back above this comment.
 
-    <span class="paper-arrow"></span>
-  </summary>
+  <div class="section-label">Work in progress</div>
 
-  <div class="paper-abstract">
+  When Shorter Lists Help: Constrained Sequential School Choice
     Real-world school choice systems almost universally cap the number of schools students may rank, yet the
-theory of constrained school choice has been developed only for simultaneous, one-shot applications
-(Haeringer and Klijn, 2009). At the same time, a growing literature studies school choice as a sequential
-game in which students observe earlier applications before submitting their own (Dur, Hammond and Kesten,
-2021), but without constraints. This paper combines the two: I study sequential school choice under
-list-length constraints, characterising equilibrium outcomes of the Boston mechanism, Deferred Acceptance,
-and Top Trading Cycles as the constraint varies. The interaction turns out to be far from neutral: the three
-mechanisms respond to the constraint in sharply different ways, and a binding constraint can act as a
-commitment device with real welfare consequences.
-  </div>
-</details>
+    theory of constrained school choice has been developed only for simultaneous, one-shot applications
+    (Haeringer and Klijn, 2009). At the same time, a growing literature studies school choice as a sequential
+    game in which students observe earlier applications before submitting their own (Dur, Hammond and Kesten,
+    2021), but without constraints. This paper combines the two: I study sequential school choice under
+    list-length constraints, characterising equilibrium outcomes of the Boston mechanism, Deferred Acceptance,
+    and Top Trading Cycles as the constraint varies. The interaction turns out to be far from neutral: the three
+    mechanisms respond to the constraint in sharply different ways, and a binding constraint can act as a
+    commitment device with real welfare consequences.
 
-<details class="paper-item">
-  <summary>
-    <span class="paper-text">
-      <strong>Safety in Numbers? Application Portfolios with Endogenous Cutoffs</strong>
-    </span>
+  Safety in Numbers? Application Portfolios with Endogenous Cutoffs
+    Applicants hedge (a reach, a match, a safety). But a college is only a safety relative to where this year's
+    admission cutoffs land, and those cutoffs are set by where everyone else applies. This paper studies
+    application portfolios in a large market in which students know their own exam score but not the cutoffs,
+    which fluctuate with cohort size and capacity. Because hedging is what determines cutoffs, safety is
+    endogenous: insuring against a strong cohort raises the cutoffs at precisely the colleges applicants retreat
+    toward. I characterise equilibrium portfolios and show that whether hedging creates value or merely wastes
+    seats depends on whether declined offers are recycled.
 
-    <span class="paper-arrow"></span>
-  </summary>
-
-  <div class="paper-abstract">
-    Applicants hedge—a reach, a match, a safety. But a college is only a safety relative to where this year's
-admission cutoffs land, and those cutoffs are set by where everyone else applies. This paper studies
-application portfolios in a large market in which students know their own exam score but not the cutoffs,
-which fluctuate with cohort size and capacity. Because hedging is what determines cutoffs, safety is
-endogenous: insuring against a strong cohort raises the cutoffs at precisely the colleges applicants retreat
-toward. I characterise equilibrium portfolios and show that whether hedging creates value or merely wastes
-seats depends on whether declined offers are recycled.
-  </div>
-</details>
-
-<details class="paper-item">
-  <summary>
-    <span class="paper-text">
-      <strong>Stable but Unreachable: Decision Risk in Decentralised College Admissions</strong>
-    </span>
-
-    <span class="paper-arrow"></span>
-  </summary>
-
-  <div class="paper-abstract">
+  Stable but Unreachable: Decision Risk in Decentralised College Admissions
     In decentralised college admissions, students must commit to one offer before knowing how rivals will act
-or how they will be graded, and can therefore be wrong. We call this decision risk, and show it is identically
-zero under any strategy-proof centralised mechanism: the benchmark is a theorem, not an estimated
-counterfactual. Characterising the admissions game, we measure risk over stable matchings using confirmation
-weights—the chance a higher-ranked rival actually contests a seat. We characterise how risk varies across
-stable outcomes and with the information available to students, and show the measure is estimable from
-administrative data.
-  </div>
-</details>
+    or how they will be graded, and can therefore be wrong. We call this decision risk, and show it is identically
+    zero under any strategy-proof centralised mechanism: the benchmark is a theorem, not an estimated
+    counterfactual. Characterising the admissions game, we measure risk over stable matchings using confirmation
+    weights (the chance a higher-ranked rival actually contests a seat). We characterise how risk varies across
+    stable outcomes and with the information available to students, and show the measure is estimable from
+    administrative data.
 
-  </main>
+  ============================================================================================ -->
 
-</div>
+</main>
 
-<div id="copy-toast" class="copy-toast">
-  ✓ Email address copied to clipboard
-</div>
-
-<script>
-  function copyEmail() {
-    navigator.clipboard.writeText("Trofim.Agarkov@glasgow.ac.uk").then(function () {
-      const toast = document.getElementById("copy-toast");
-      toast.classList.add("show");
-
-      setTimeout(function () {
-        toast.classList.remove("show");
-      }, 2200);
-    });
-  }
-</script>
+<footer class="site-footer">
+  <div>Trofim Agarkov · Adam Smith Business School, University of Glasgow</div>
+</footer>
 
 </body>
 </html>

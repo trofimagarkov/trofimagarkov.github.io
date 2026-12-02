@@ -2,76 +2,107 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Trofim Agarkov</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- IMPORTANT: absolute path so it works on all pages -->
+  <title>Research | Trofim Agarkov</title>
+  <meta name="description" content="Research by Trofim Agarkov: gap years and early-career earnings, and causal mediation analysis with categorical mediators.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="/site.js" defer></script>
 </head>
-
 <body>
 
-<header>
-  <div class="site-title">
-    <a href="/">Trofim Agarkov</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-name" href="/">Trofim Agarkov</a>
+    <nav class="site-nav">
+      <a href="/">Home</a>
+      <a href="/research/" class="active">Research</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/Trofim_Agarkov_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
-
-  <nav>
-    <a href="/">Home</a>
-    <a href="/research/">Research</a>
-    <a href="/teaching/">Teaching</a>
-    <a href="/Trofim_Agarkov_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
-  </nav>
 </header>
 
-<div class="page-wrapper">
+<main>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <img src="/Trofim_Agarkov.jpg" alt="Trofim Agarkov" class="profile-photo">
+  <h1>Research</h1>
+  <!-- <p><a class="btn" href="/papers/research-statement.pdf">Research statement</a></p> -->
 
-    <h2>Trofim Agarkov</h2>
+  <div class="section-label">Working papers</div>
 
-    <p class="bio">
-      PhD Student in Economics<br>
-      University of Glasgow
-    </p>
+  <!-- ========== Gap year ========== -->
+  <article class="research-entry">
+    <div>
+      <div class="paper-title">The Cost of a Gap Year: Education Delay and Career Outcomes</div>
+      <div class="paper-meta">
+        with <a href="https://www.gla.ac.uk/schools/business/staff/anwenzhang/">Anwen Zhang</a>
+        and <a href="https://www.smontoyablandon.com/">Santiago Montoya-Blandón</a>
+        · Draft available on request
+      </div>
+      <p>
+        This paper examines the association between taking a gap year before higher education and
+        early-career earnings in the UK. Using the Next Steps cohort linked to administrative school records,
+        I compare students who defer university entry with those who enrol immediately, using OLS, matching,
+        and sensitivity analyses. Gap-year participation is associated with lower earnings at ages 25 and 32,
+        though the penalty declines over time. The effects are largest for unplanned and non-labour-market gap
+        years, while labour-market-oriented gap years show little effect.
+      </p>
+      <div class="paper-buttons">
+        <!-- <a class="btn" href="/papers/gap-year.pdf">Paper</a> -->
+        <!-- <a class="btn" href="/papers/gap-year-slides.pdf">Slides</a> -->
+        <button class="btn" data-toggle="pres-gapyear" aria-expanded="false">Presentations</button>
+      </div>
+      <div class="paper-panel presentations" id="pres-gapyear">
+        <!-- List conferences and seminars, most recent first -->
+        Add presentations here.
+      </div>
+    </div>
+    <div>
+      <!-- Replace the placeholder with: <img class="teaser" src="/img/gap-year-teaser.png" alt="..."> -->
+      <div class="teaser-placeholder">Teaser figure<br>(for example, earnings gap by age)</div>
+    </div>
+  </article>
 
-    <p class="sidebar-link">
-      <i class="fa-solid fa-envelope sidebar-icon"></i>
-      <a href="mailto:Trofim.Agarkov@glasgow.ac.uk">Email</a>
-    </p>
+  <!-- ========== Categorical mediation ========== -->
+  <article class="research-entry">
+    <div>
+      <div class="paper-title">Exact Parametric Causal Mediation Analysis with a Categorical Mediator</div>
+      <div class="paper-meta">
+        with <a href="https://www.smontoyablandon.com/">Santiago Montoya-Blandón</a>
+        · Draft available on request
+      </div>
+      <p>
+        This paper develops a parametric framework for causal mediation analysis with nominal categorical
+        mediators, such as occupation, education, or sector. Building on Imai et al. (2010), I derive closed-form
+        expressions for the direct and indirect effects on the natural outcome scale, with the indirect effect
+        decomposed additively by mediator category. The paper also clarifies the relationship with inverse odds
+        ratio weighting, highlighting its strengths and limitations. Simulations show that the proposed approach
+        performs well, especially when treatment-mediator interactions are present.
+      </p>
+      <div class="paper-buttons">
+        <!-- <a class="btn" href="/papers/categorical-mediation.pdf">Paper</a> -->
+        <!-- <a class="btn" href="https://github.com/trofimagarkov/categorical-mediation">Code</a> -->
+        <button class="btn" data-toggle="pres-mediation" aria-expanded="false">Presentations</button>
+      </div>
+      <div class="paper-panel presentations" id="pres-mediation">
+        Add presentations here.
+      </div>
+    </div>
+    <div>
+      <!-- Replace the placeholder with: <img class="teaser" src="/img/mediation-teaser.png" alt="..."> -->
+      <div class="teaser-placeholder">Teaser figure<br>(for example, indirect effect by mediator category)</div>
+    </div>
+  </article>
 
-    <p class="sidebar-link">
-      <i class="fa-brands fa-linkedin sidebar-icon"></i>
-      <a href="https://www.linkedin.com/in/trofimagarkov/">LinkedIn</a>
-    </p>
+  <!-- Work in progress section hidden: see the commented block at the bottom of /index.html -->
 
-    <p class="sidebar-link">
-      <i class="fa-brands fa-telegram sidebar-icon"></i>
-      <a href="https://t.me/trofimagarkov">Telegram</a>
-    </p>
+</main>
 
-    <p class="sidebar-link">
-      <i class="fa-solid fa-link sidebar-icon"></i>
-      <a href="https://www.trofimagarkov.com">Website</a>
-    </p>
-
-  </aside>
-
-  <!-- MAIN CONTENT -->
-  <main class="content">
-
-    <h1>Research</h1>
-
-    <section class="content-card">
-      In construction
-    </section>
-
-  </main>
-
-</div>
+<footer class="site-footer">
+  <div>Trofim Agarkov · Adam Smith Business School, University of Glasgow</div>
+</footer>
 
 </body>
 </html>

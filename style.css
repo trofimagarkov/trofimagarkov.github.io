@@ -1,445 +1,246 @@
+/* ============================================================
+   trofimagarkov.com — site styles
+   Palette: University of Glasgow brand toolkit (2026)
+   ============================================================ */
+
+:root {
+  --uofg-blue: #011451;   /* University Blue: name, headings, nav */
+  --link: #005398;        /* Secondary dark blue: links */
+  --jm-red: #7D2239;      /* Secondary dark red: job market badge only */
+  --text: #1a1a1a;
+  --muted: #5a5a5a;
+  --rule: #e3e3e3;
+  --btn-border: #c9d3e3;
+  --max: 820px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #111;
-  background: white;
-  font-size: 20px;
-  line-height: 1.55;
-}
-
-/* top bar */
-
-header {
-  display: grid;
-  grid-template-columns: 280px minmax(0, 1000px);
-  column-gap: 70px;
-  max-width: 1380px;
-  margin: 0 auto;
-  padding: 24px 5%;
-  border-bottom: 1px solid #e5e5e5;
-  align-items: center;
-}
-
-.site-title {
-  grid-column: 1;
-}
-
-.site-title a {
-  color: #111;
-  font-size: 25px;
-  font-weight: bold;
-  text-decoration: none;
-  padding-bottom: 14px;
-  border-bottom: 2px solid #111;
-}
-
-nav {
-  grid-column: 2;
-}
-
-nav a {
-  margin-right: 42px;
-  color: #111;
-  text-decoration: none;
-  font-size: 25px;
-}
-
-nav a:last-child {
-  margin-right: 0;
-}
-
-nav a:hover {
-  color: #2aa6c8;
-}
-
-/* full layout */
-
-.page-wrapper {
-  display: grid;
-  grid-template-columns: 280px minmax(0, 1000px);
-  column-gap: 70px;
-  max-width: 1380px;
-  margin: 55px auto;
-  padding: 0 5%;
-}
-
-/* sidebar */
-
-.sidebar {
-  font-size: 18px;
-  color: #111;
-}
-
-.profile-photo {
-  width: 235px;
-  height: 235px;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
-  margin-bottom: 22px;
-  border: 1px solid #eee;
-}
-
-.sidebar h2 {
-  font-size: 25px;
-  color: #111;
-  margin: 0 0 14px 0;
-}
-
-.bio {
-  margin-bottom: 26px;
-}
-
-.sidebar-link {
-  margin: 14px 0;
-}
-
-.sidebar a {
-  color: #111;
-  text-decoration: none;
-}
-
-.sidebar a:hover {
-  color: #2aa6c8;
-}
-
-.sidebar-icon {
-  width: 24px;
-  margin-right: 12px;
-  color: #111;
-  text-align: center;
-}
-
-/* main content */
-
-.content {
-  max-width: 1000px;
-  color: #111;
-}
-
-.content h1 {
-  color: #111;
-  font-size: 38px;
-  line-height: 1.1;
-  margin-top: 0;
-  margin-bottom: 22px;
-}
-
-.content h2 {
-  color: #111;
-  font-size: 34px;
-  margin-top: 40px;
-  margin-bottom: 18px;
-}
-
-.content p {
-  margin: 0 0 24px 0;
-}
-
-.content a {
-  color: #222;
-  text-decoration: underline;
-}
-
-.content a:hover {
-  color: #2aa6c8;
-}
-
-/* expandable paper items */
-
-.paper-item {
-  border-bottom: 1px solid #777;
-  padding: 0;
-  margin: 0 0 28px 0;
-}
-
-.paper-item summary {
-  list-style: none;
-  cursor: pointer;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 24px;
-  padding: 14px 0;
-}
-
-.paper-item summary::-webkit-details-marker {
-  display: none;
-}
-
-.paper-text {
-  font-size: 20px;
-  line-height: 1.4;
-  color: #111;
-}
-
-.paper-text strong {
-  font-weight: 700;
-}
-
-.paper-text a {
-  color: #222;
-  text-decoration: underline;
-}
-
-.paper-text a:hover {
-  color: #2aa6c8;
-}
-
-.paper-arrow {
-  width: 14px;
-  height: 14px;
-  border-right: 3px solid #777;
-  border-bottom: 3px solid #777;
-  transform: rotate(45deg);
-  transition: transform 0.2s ease, border-color 0.2s ease;
-  justify-self: end;
-  margin-right: 8px;
-}
-
-.paper-item summary:hover .paper-arrow {
-  border-color: #111;
-}
-
-.paper-item[open] .paper-arrow {
-  transform: rotate(225deg);
-}
-
-.paper-abstract {
-  padding: 16px 0 24px 0;
-  font-size: 20px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px;
   line-height: 1.65;
-  color: #111;
 }
 
-.interest-list {
-  margin-top: 0;
-  margin-bottom: 30px;
-  padding-left: 24px;
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Header / navigation ---------- */
+
+.site-header {
+  border-bottom: 2px solid var(--uofg-blue);
 }
 
-.interest-list li {
-  margin-bottom: 6px;
-}
-
-/* reusable content cards */
-
-.content-card {
-  box-sizing: border-box;
-  border: 1px solid #d8e0ea;
-  border-radius: 10px;
-  padding: 24px 28px;
-  margin: 26px 0;
-  background: #fff;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
-}
-
-/* job / teaching cards */
-
-.job-card {
-  color: #111;
-}
-
-.job-row {
+.site-header .inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 14px 24px;
   display: flex;
-  gap: 18px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.site-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--uofg-blue);
+}
+.site-name:hover { text-decoration: none; }
+
+.site-nav { display: flex; gap: 22px; font-size: 15px; }
+.site-nav a { color: var(--muted); padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--uofg-blue); text-decoration: none; }
+.site-nav a.active { color: var(--uofg-blue); font-weight: 600; border-bottom-color: var(--uofg-blue); }
+
+/* ---------- Page body ---------- */
+
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--uofg-blue);
+  margin: 0 0 16px;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--uofg-blue);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 6px;
+  margin: 32px 0 16px;
+}
+
+/* ---------- Profile (home) ---------- */
+
+.profile {
+  display: flex;
+  gap: 28px;
   align-items: flex-start;
 }
 
-.job-logo {
-  width: 46px;
-  height: 46px;
-  border-radius: 6px;
-  color: white;
-  font-size: 13px;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.profile-photo {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
   flex-shrink: 0;
-  margin-top: -6px;
 }
 
-.uofg-logo {
-  background: #003865;
-}
+.profile-text p { margin: 0 0 12px; }
 
-.hse-logo {
-  background: #1d4f91;
-}
-
-.job-body {
-  flex: 1;
-  min-width: 0;
-}
-
-.job-title-row {
+.profile-links {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 24px;
-  margin-bottom: 16px;
-}
-
-.job-title-row h3 {
-  margin: 0;
-  font-size: 24px;
-  font-weight: normal;
-  color: #111;
-  flex: 1;
-  min-width: 0;
-}
-
-.job-title-row h3 strong {
-  font-weight: 700;
-}
-
-.job-title-row h3 em {
-  font-style: italic;
-  font-weight: normal;
-  margin-left: 10px;
-}
-
-.job-date {
-  font-size: 20px;
-  color: #111;
-  font-style: normal;
-  white-space: nowrap;
-}
-
-.job-list {
-  margin: 0;
-  padding-left: 24px;
-}
-
-.job-list li {
-  margin-bottom: 8px;
-}
-
-.job-list li:last-child {
-  margin-bottom: 0;
-}
-
-.course-code {
-  color: #666;
-  font-weight: normal;
-  margin-right: 8px;
-}
-
-.course-name {
-  color: #111;
-  font-weight: normal;
-}
-
-.sidebar-copy-line {
-  margin: -8px 0 14px 36px;
+  flex-wrap: wrap;
+  gap: 6px 18px;
   font-size: 15px;
 }
 
-.copy-email-button {
-  border: none;
-  background: none;
-  padding: 0;
-  color: #111;
+/* ---------- Paper entries ---------- */
+
+.paper { margin-bottom: 22px; }
+
+.paper-title {
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--uofg-blue);
+}
+a.paper-title { color: var(--uofg-blue); }
+
+.paper-meta {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin: 2px 0 8px;
+}
+
+.paper-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.btn {
+  display: inline-block;
   font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  padding: 3px 10px;
+  border: 1px solid var(--btn-border);
+  border-radius: 3px;
+  background: #ffffff;
+  color: var(--uofg-blue);
   cursor: pointer;
-  text-decoration: underline;
+}
+.btn:hover { border-color: var(--uofg-blue); text-decoration: none; }
+.btn[aria-expanded="true"] { background: #eef1f7; }
+
+.btn-jm {
+  background: var(--jm-red);
+  border-color: var(--jm-red);
+  color: #ffffff;
+  cursor: default;
+}
+.btn-jm:hover { border-color: var(--jm-red); }
+
+.paper-panel {
+  display: none;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #333;
+  margin: 10px 0 4px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--btn-border);
+  max-width: 700px;
+}
+.paper-panel.open { display: block; }
+
+.paper-panel pre {
+  margin: 0;
+  font-size: 12.5px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-.copy-email-button:hover {
-  color: #2aa6c8;
+.copy-note { font-size: 12.5px; color: var(--muted); margin-left: 6px; }
+
+/* ---------- Research page: detailed entries ---------- */
+
+.research-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 24px;
+  padding-bottom: 26px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid var(--rule);
+}
+.research-entry:last-child { border-bottom: none; }
+
+.research-entry p { margin: 8px 0; font-size: 15px; }
+
+.teaser {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
 }
 
-.copy-toast {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  background: #111;
-  color: white;
-  padding: 12px 18px;
-  border-radius: 8px;
-  font-size: 16px;
-  opacity: 0;
-  transform: translateY(10px);
-  pointer-events: none;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-  z-index: 9999;
+.teaser-placeholder {
+  border: 1px dashed #b9c2d3;
+  border-radius: 4px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+  color: #8a93a6;
+  padding: 12px;
 }
 
-.copy-toast.show {
-  opacity: 1;
-  transform: translateY(0);
+.presentations { font-size: 14px; color: var(--muted); }
+
+/* ---------- Teaching page ---------- */
+
+.role { margin-bottom: 22px; }
+.role-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
 }
+.role-title { font-weight: 600; color: var(--uofg-blue); }
+.role-place { color: var(--muted); }
+.role-dates { font-size: 14px; color: var(--muted); }
+.role ul { margin: 6px 0 0; padding-left: 20px; }
+.role li { margin: 2px 0; }
 
-/* mobile */
+/* ---------- Footer ---------- */
 
-@media (max-width: 900px) {
-  header {
-    display: block;
-    padding: 20px 24px;
-  }
+.site-footer {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px 32px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.site-footer > div { border-top: 1px solid var(--rule); padding-top: 18px; }
 
-  .site-title {
-    margin-bottom: 16px;
-  }
+/* ---------- Small screens ---------- */
 
-  nav {
-    margin-left: 0;
-  }
-
-  nav a {
-    display: inline-block;
-    margin-right: 22px;
-    margin-top: 12px;
-    font-size: 20px;
-  }
-
-  .page-wrapper {
-    display: block;
-    margin: 35px auto;
-    padding: 0 24px;
-  }
-
-  .sidebar {
-    margin-bottom: 40px;
-  }
-
-  .content h1 {
-    font-size: 32px;
-  }
-
-  .paper-text {
-    font-size: 18px;
-  }
-
-  .paper-abstract {
-    font-size: 18px;
-  }
-
-  .content-card {
-    padding: 20px;
-  }
-
-  .job-row {
-    display: flex;
-    gap: 14px;
-  }
-
-  .job-logo {
-    margin-top: 0;
-  }
-
-  .job-title-row {
-    display: block;
-  }
-
-  .job-date {
-    display: block;
-    margin-top: 8px;
-  }
-
-  .job-list {
-    padding-left: 22px;
-    margin-top: 14px;
-  }
+@media (max-width: 640px) {
+  .profile { flex-direction: column; align-items: center; text-align: left; }
+  .profile-photo { width: 120px; height: 120px; }
+  .research-entry { grid-template-columns: minmax(0, 1fr); }
+  .site-nav { gap: 16px; }
 }
