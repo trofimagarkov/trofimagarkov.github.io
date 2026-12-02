@@ -11,7 +11,7 @@
   --muted: #5a5a5a;
   --rule: #e3e3e3;
   --btn-border: #c9d3e3;
-  --max: 820px;
+  --max: 1040px;
 }
 
 * { box-sizing: border-box; }
@@ -61,11 +61,59 @@ a:hover { text-decoration: underline; }
 
 /* ---------- Page body ---------- */
 
-main {
+/* Two-column layout: sidebar (photo + contact) | content */
+.layout {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 28px 24px 48px;
+  padding: 32px 24px 48px;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
 }
+
+main { min-width: 0; }
+main > :first-child { margin-top: 0; }
+
+.sidebar {
+  position: sticky;
+  top: 24px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.sidebar-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.sidebar-name {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--uofg-blue);
+  margin: 14px 0 4px;
+}
+
+.sidebar-role { color: var(--muted); margin: 0 0 14px; }
+
+.sidebar-links {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--rule);
+}
+.sidebar-links li { margin: 0 0 6px; }
+.sidebar-links .label {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sidebar-links a { word-break: break-word; }
 
 h1 {
   font-size: 24px;
@@ -85,30 +133,9 @@ h1 {
   margin: 32px 0 16px;
 }
 
-/* ---------- Profile (home) ---------- */
+/* ---------- Bio (home) ---------- */
 
-.profile {
-  display: flex;
-  gap: 28px;
-  align-items: flex-start;
-}
-
-.profile-photo {
-  width: 132px;
-  height: 132px;
-  border-radius: 50%;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-.profile-text p { margin: 0 0 12px; }
-
-.profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 18px;
-  font-size: 15px;
-}
+.bio p { margin: 0 0 12px; }
 
 /* ---------- Paper entries ---------- */
 
@@ -238,9 +265,18 @@ a.paper-title { color: var(--uofg-blue); }
 
 /* ---------- Small screens ---------- */
 
-@media (max-width: 640px) {
-  .profile { flex-direction: column; align-items: center; text-align: left; }
-  .profile-photo { width: 120px; height: 120px; }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 24px; }
+  .sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 0 18px;
+    align-items: start;
+  }
+  .sidebar-photo { grid-row: span 3; }
+  .sidebar-name { margin-top: 0; }
+  .sidebar-links { border-top: none; padding-top: 0; }
   .research-entry { grid-template-columns: minmax(0, 1fr); }
   .site-nav { gap: 16px; }
 }
