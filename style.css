@@ -67,7 +67,7 @@ a:hover { text-decoration: underline; }
   margin: 0 auto;
   padding: 32px 24px 48px;
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-columns: 232px minmax(0, 1fr);
   gap: 48px;
   align-items: start;
 }
@@ -100,20 +100,25 @@ main > :first-child { margin-top: 0; }
 .sidebar-role { color: var(--muted); margin: 0 0 14px; }
 
 .sidebar-links {
+  font-size: 13.5px;
   list-style: none;
   margin: 0;
   padding: 12px 0 0;
   border-top: 1px solid var(--rule);
 }
-.sidebar-links li { margin: 0 0 6px; }
-.sidebar-links .label {
-  display: block;
-  font-size: 11.5px;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--muted);
+.sidebar-links li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
 }
-.sidebar-links a { word-break: break-word; }
+.sidebar-links .icon {
+  width: 15px;
+  height: 15px;
+  fill: var(--uofg-blue);
+  flex-shrink: 0;
+}
+.sidebar-links a { overflow-wrap: anywhere; }
 
 h1 {
   font-size: 24px;
