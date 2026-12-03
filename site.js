@@ -1,5 +1,23 @@
-// Toggle buttons: <button class="btn" data-toggle="panel-id">Abstract</button>
-// Copy buttons:   <button class="btn" data-copy="pre-id">Cite</button>
+// ------------------------------------------------------------
+// Theme toggle (light/dark), remembered between visits.
+// The saved theme is applied in <head> before the page paints.
+// ------------------------------------------------------------
+document.addEventListener("DOMContentLoaded", function () {
+  var toggle = document.getElementById("theme-toggle");
+  if (!toggle) return;
+  toggle.addEventListener("click", function () {
+    var root = document.documentElement;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+});
+
+// ------------------------------------------------------------
+// Paper buttons
+//   <button class="btn" data-toggle="panel-id">  opens/closes a panel
+//   <button class="btn" data-copy="pre-id">      copies BibTeX
+// ------------------------------------------------------------
 document.addEventListener("click", function (e) {
   var btn = e.target.closest("[data-toggle]");
   if (btn) {
@@ -17,7 +35,7 @@ document.addEventListener("click", function (e) {
     navigator.clipboard.writeText(src.textContent.trim()).then(function () {
       var note = copyBtn.parentNode.querySelector(".copy-note");
       if (note) {
-        note.textContent = "Copied";
+        note.textContent = copyBtn.getAttribute("data-copied") || "Copied";
         setTimeout(function () { note.textContent = ""; }, 1800);
       }
     });

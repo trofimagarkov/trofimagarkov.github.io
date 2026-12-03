@@ -1,0 +1,19 @@
+# Contact details and links shown in the sidebar on every page.
+email: trofim.agarkov@glasgow.ac.uk
+cv: /Trofim_Agarkov_CV.pdf
+photo: /headshot.jpg
+linkedin: https://www.linkedin.com/in/trofimagarkov/
+github: https://github.com/trofimagarkov
+scholar: ""        # paste your Google Scholar URL here when you have one
+
+advisors:
+  - name: Anwen Zhang
+    url: https://www.gla.ac.uk/schools/business/staff/anwenzhang/
+  - name: Santiago Montoya-Blandón
+    url: https://www.smontoyablandon.com/
+  - name: Tanya Wilson
+    url: https://www.gla.ac.uk/schools/business/staff/tanyawilson/
+
+# Set to true when you are on the job market (shows the line under your bio)
+on_job_market: false
+job_market_year: "2027–28"

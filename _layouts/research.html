@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+<h1>{{ t.research_title }}</h1>
+
+{%- assign shown_wip = 0 -%}
+{%- for p in site.data.papers -%}
+  {%- if p.section == "wip" and p.hidden != true -%}{%- assign shown_wip = shown_wip | plus: 1 -%}{%- endif -%}
+{%- endfor %}
+
+<div class="section-label">{{ t.working_papers }}</div>
+{%- for p in site.data.papers %}
+  {%- if p.section == "working" and p.hidden != true %}
+  {% include paper-detail.html %}
+  {%- endif %}
+{%- endfor %}
+
+{%- if shown_wip > 0 %}
+<div class="section-label">{{ t.wip }}</div>
+{%- for p in site.data.papers %}
+  {%- if p.section == "wip" and p.hidden != true %}
+  {% include paper-detail.html %}
+  {%- endif %}
+{%- endfor %}
+{%- endif %}

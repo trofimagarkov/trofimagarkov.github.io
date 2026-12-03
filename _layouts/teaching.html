@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+<h1>{{ t.teaching_title }}</h1>
+
+{%- for inst in site.data.teaching %}
+<div class="section-label">{{ inst.institution[lang] | default: inst.institution.en }}</div>
+  {%- for r in inst.roles %}
+  {%- assign unit = r.unit[lang] | default: r.unit.en %}
+  <div class="role">
+    <div class="role-head">
+      <span><span class="role-title">{{ r.title[lang] | default: r.title.en }}</span>{% if unit and unit != "" %} <span class="role-place">· {{ unit }}</span>{% endif %}</span>
+      <span class="role-dates">{{ r.from }} – {% if r.to == "present" %}{{ t.present }}{% else %}{{ r.to }}{% endif %}</span>
+    </div>
+    <ul>
+      {%- for c in r.courses %}
+      <li>{% if c.code %}{{ c.code }} · {% endif %}{{ c.name[lang] | default: c.name.en }}{% if c.slides %} · <a href="{{ c.slides }}">{{ t.btn.slides }}</a>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+{%- endfor %}
+
+{%- if site.data.recognition.size > 0 %}
+<div class="section-label">{{ t.recognition }}</div>
+<ul>
+  {%- for item in site.data.recognition %}
+  <li>{{ item[lang] | default: item.en }}{% if item.year %}, {{ item.year }}{% endif %}</li>
+  {%- endfor %}
+</ul>
+{%- endif %}

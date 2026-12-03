@@ -1,0 +1,62 @@
+# ============================================================
+# Teaching. Text in {en, ru, es} is translated; anything with only
+# "en" is shown in English in every language (e.g. course names).
+#
+# Course fields:
+#   name     course name ({en: ...}, optionally ru / es)
+#   code     e.g. ECON4020 (optional)
+#   slides   link to the course page, e.g. /slides/ECON4020/ (optional)
+# ============================================================
+
+- institution:
+    en: University of Glasgow
+    ru: Университет Глазго
+    es: Universidad de Glasgow
+  roles:
+    - title:
+        en: Tutor
+        ru: Преподаватель
+        es: Tutor
+      unit:
+        en: Access to Higher Education programme
+        ru: программа Access to Higher Education
+        es: programa Access to Higher Education
+      from: "2026"
+      to: present
+      courses:
+        - name: {en: "Access: Economics"}
+
+    - title:
+        en: Graduate Teaching Assistant
+        ru: Ассистент преподавателя
+        es: Ayudante de docencia
+      unit:
+        en: Adam Smith Business School
+        ru: Школа бизнеса имени Адама Смита
+        es: Adam Smith Business School
+      from: "2023"
+      to: present
+      courses:
+        - name: {en: Microeconomic Analysis}
+        - name: {en: Market Failures and Mechanism Design}
+        - name: {en: Introductory Economics}
+        - name: {en: Introductory Statistics}
+        - name: {en: Bayesian Data Analysis}
+
+- institution:
+    en: Higher School of Economics
+    ru: НИУ «Высшая школа экономики»
+    es: Escuela Superior de Economía (HSE)
+  roles:
+    - title:
+        en: Teaching Assistant
+        ru: Ассистент преподавателя
+        es: Ayudante de docencia
+      unit: {en: ""}
+      from: "2019"
+      to: "2021"
+      courses:
+        - name: {en: Linear Algebra, ru: Линейная алгебра, es: Álgebra lineal}
+        - name: {en: Methods of Optimisation, ru: Методы оптимизации, es: Métodos de optimización}
+        - name: {en: Dynamical Systems in Economics, ru: Динамические системы в экономике, es: Sistemas dinámicos en economía}
+

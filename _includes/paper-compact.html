@@ -1,0 +1,19 @@
+<div class="paper">
+  <div class="paper-title">{% if p.links.paper and p.links.paper != "" %}<a class="paper-title" href="{{ p.links.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+  {% include paper-meta.html %}
+  <div class="paper-buttons">
+    {%- if p.jmp %}<span class="btn btn-jm">{{ t.btn.jmp }}</span>{% endif %}
+    <button class="btn" type="button" data-toggle="abs-{{ p.id }}" aria-expanded="false">{{ t.btn.abstract }}</button>
+    {%- if p.links.paper and p.links.paper != "" %}<a class="btn" href="{{ p.links.paper }}">{{ t.btn.paper }}</a>{% endif %}
+    {%- if p.links.slides and p.links.slides != "" %}<a class="btn" href="{{ p.links.slides }}">{{ t.btn.slides }}</a>{% endif %}
+    {%- if p.links.code and p.links.code != "" %}<a class="btn" href="{{ p.links.code }}">{{ t.btn.code }}</a>{% endif %}
+    {%- if p.bibtex %}<button class="btn" type="button" data-toggle="bib-{{ p.id }}" aria-expanded="false">{{ t.btn.cite }}</button>{% endif %}
+  </div>
+  <div class="paper-panel" id="abs-{{ p.id }}">{{ p.abstract }}</div>
+  {%- if p.bibtex %}
+  <div class="paper-panel" id="bib-{{ p.id }}">
+    <pre id="bibtex-{{ p.id }}">{{ p.bibtex | escape }}</pre>
+    <button class="btn btn-copy" type="button" data-copy="bibtex-{{ p.id }}" data-copied="{{ t.btn.copied }}">{{ t.btn.copy }}</button><span class="copy-note"></span>
+  </div>
+  {%- endif %}
+</div>

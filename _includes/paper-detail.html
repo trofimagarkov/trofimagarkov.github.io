@@ -1,0 +1,32 @@
+<article class="research-entry">
+  <div>
+    <div class="paper-title">{% if p.links.paper and p.links.paper != "" %}<a class="paper-title" href="{{ p.links.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+    {% include paper-meta.html %}
+    <p>{{ p.abstract }}</p>
+    <div class="paper-buttons">
+      {%- if p.jmp %}<span class="btn btn-jm">{{ t.btn.jmp }}</span>{% endif %}
+      {%- if p.links.paper and p.links.paper != "" %}<a class="btn" href="{{ p.links.paper }}">{{ t.btn.paper }}</a>{% endif %}
+      {%- if p.links.slides and p.links.slides != "" %}<a class="btn" href="{{ p.links.slides }}">{{ t.btn.slides }}</a>{% endif %}
+      {%- if p.links.appendix and p.links.appendix != "" %}<a class="btn" href="{{ p.links.appendix }}">{{ t.btn.appendix }}</a>{% endif %}
+      {%- if p.links.code and p.links.code != "" %}<a class="btn" href="{{ p.links.code }}">{{ t.btn.code }}</a>{% endif %}
+      {%- if p.presentations.size > 0 %}<button class="btn" type="button" data-toggle="pres-{{ p.id }}" aria-expanded="false">{{ t.btn.presentations }}</button>{% endif %}
+      {%- if p.bibtex %}<button class="btn" type="button" data-toggle="rbib-{{ p.id }}" aria-expanded="false">{{ t.btn.cite }}</button>{% endif %}
+    </div>
+    {%- if p.presentations.size > 0 %}
+    <div class="paper-panel presentations" id="pres-{{ p.id }}">{{ p.presentations | join: "; " }}</div>
+    {%- endif %}
+    {%- if p.bibtex %}
+    <div class="paper-panel" id="rbib-{{ p.id }}">
+      <pre id="rbibtex-{{ p.id }}">{{ p.bibtex | escape }}</pre>
+      <button class="btn btn-copy" type="button" data-copy="rbibtex-{{ p.id }}" data-copied="{{ t.btn.copied }}">{{ t.btn.copy }}</button><span class="copy-note"></span>
+    </div>
+    {%- endif %}
+  </div>
+  <div>
+    {%- if p.teaser and p.teaser != "" %}
+    <img class="teaser" src="{{ p.teaser }}" alt="">
+    {%- else %}
+    <div class="teaser-placeholder">{{ t.teaser }}<br>({{ p.teaser_hint }})</div>
+    {%- endif %}
+  </div>
+</article>

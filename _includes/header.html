@@ -1,0 +1,43 @@
+<header class="site-header">
+  <div class="inner">
+    <a class="site-name" href="{{ t.prefix }}/">{{ t.name }}</a>
+    <div class="header-right">
+      <nav class="site-nav">
+        <a href="{{ t.prefix }}/"{% if page.page_id == "home" %} class="active"{% endif %}>{{ t.nav.home }}</a>
+        <a href="{{ t.prefix }}/research/"{% if page.page_id == "research" %} class="active"{% endif %}>{{ t.nav.research }}</a>
+        <a href="{{ t.prefix }}/teaching/"{% if page.page_id == "teaching" %} class="active"{% endif %}>{{ t.nav.teaching }}</a>
+        <a href="{{ site.data.profile.cv }}" target="_blank" rel="noopener">{{ t.nav.cv }}</a>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="{{ t.language }}">
+          {%- for l in site.languages -%}
+            {%- if l == lang -%}
+              <span class="current" aria-current="true">{{ site.data.i18n.labels[l] }}</span>
+            {%- else -%}
+              <a href="{{ site.data.i18n[l].prefix }}{{ path }}" hreflang="{{ l }}" lang="{{ l }}">{{ site.data.i18n.labels[l] }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="{{ t.theme }}" title="{{ t.theme }}">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <mask id="moon-mask">
+              <rect x="0" y="0" width="24" height="24" fill="white"></rect>
+              <circle class="moon-cut" cx="17.5" cy="8" r="7.5" fill="black"></circle>
+            </mask>
+            <circle class="sun-core" cx="12" cy="12" r="8.5" mask="url(#moon-mask)"></circle>
+            <g class="sun-rays">
+              <line x1="12" y1="1.5" x2="12" y2="3.5"></line>
+              <line x1="12" y1="20.5" x2="12" y2="22.5"></line>
+              <line x1="1.5" y1="12" x2="3.5" y2="12"></line>
+              <line x1="20.5" y1="12" x2="22.5" y2="12"></line>
+              <line x1="4.6" y1="4.6" x2="6" y2="6"></line>
+              <line x1="18" y1="18" x2="19.4" y2="19.4"></line>
+              <line x1="4.6" y1="19.4" x2="6" y2="18"></line>
+              <line x1="18" y1="6" x2="19.4" y2="4.6"></line>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign profile = site.data.profile -%}
+<section class="bio">
+  {%- for para in t.bio %}
+  <p>{{ para }}</p>
+  {%- endfor %}
+  <p>
+    {{ t.advisors }}:
+    {% for a in profile.advisors -%}
+      {%- if forloop.last and forloop.length > 1 %} {{ t.and_word }} {% elsif forloop.first == false %}, {% endif -%}
+      <a href="{{ a.url }}">{{ a.name }}</a>
+    {%- endfor %}.
+  </p>
+  {%- if profile.on_job_market %}
+  <p class="job-market">{{ t.job_market | replace: "%YEAR%", profile.job_market_year }}</p>
+  {%- endif %}
+</section>
+
+<div class="section-label">{{ t.working_papers }}</div>
+{%- for p in site.data.papers %}
+  {%- if p.section == "working" and p.hidden != true %}
+  {% include paper-compact.html %}
+  {%- endif %}
+{%- endfor %}
+
+<p class="more-link"><a href="{{ t.prefix }}/research/">{{ t.more_research }}</a></p>

@@ -1,0 +1,9 @@
+# Site settings, read by GitHub Pages (Jekyll)
+title: Trofim Agarkov
+url: https://trofimagarkov.com
+
+# Languages: English is the default (served at /), others under /ru/ and /es/
+languages: [en, ru, es]
+
+exclude:
+  - README.md

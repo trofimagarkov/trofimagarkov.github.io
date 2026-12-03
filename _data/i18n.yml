@@ -1,0 +1,121 @@
+# ============================================================
+# Interface text in English, Russian and Spanish.
+# Paper titles and abstracts are NOT translated (see papers.yml).
+# ============================================================
+
+paths:
+  home: /
+  research: /research/
+  teaching: /teaching/
+
+labels:
+  en: EN
+  ru: RU
+  es: ES
+
+en:
+  prefix: ""
+  name: Trofim Agarkov
+  titles:
+    home: "Trofim Agarkov | PhD Candidate in Economics, University of Glasgow"
+    research: "Research | Trofim Agarkov"
+    teaching: "Teaching | Trofim Agarkov"
+  description: "Trofim Agarkov is a PhD candidate in Economics at the University of Glasgow working on the economics of education, labour economics and applied econometrics."
+  nav: {home: Home, research: Research, teaching: Teaching, cv: CV}
+  role: ["PhD Candidate in Economics", "Adam Smith Business School", "University of Glasgow"]
+  bio:
+    - >-
+      I am a PhD candidate in Economics at the Adam Smith Business School, University of Glasgow.
+      I study how the timing and structure of educational decisions, such as when students enter
+      university and how they apply, shape their later careers. I also develop econometric tools for
+      causal mediation analysis when the channel is categorical, such as occupation or sector.
+  advisors: "Advisors"
+  job_market: "I am on the %YEAR% job market."
+  working_papers: "Working papers"
+  wip: "Work in progress"
+  publications: "Publications"
+  more_research: "More on my research →"
+  with_word: "with"
+  and_word: "and"
+  status: {draft: "Draft available on request", submitted: "Submitted", rr: "Revise and resubmit", published: "Published"}
+  btn: {jmp: "Job market paper", abstract: "Abstract", cite: "Cite", copy: "Copy BibTeX", copied: "Copied", paper: "Paper", slides: "Slides", code: "Code", appendix: "Appendix", presentations: "Presentations"}
+  teaser: "Teaser figure"
+  research_title: "Research"
+  teaching_title: "Teaching"
+  present: "present"
+  recognition: "Recognition"
+  theme: "Switch light or dark theme"
+  language: "Language"
+  footer: "Adam Smith Business School, University of Glasgow"
+
+ru:
+  prefix: /ru
+  name: Трофим Агарков
+  titles:
+    home: "Трофим Агарков | Аспирант (PhD) по экономике, Университет Глазго"
+    research: "Исследования | Трофим Агарков"
+    teaching: "Преподавание | Трофим Агарков"
+  description: "Трофим Агарков — аспирант (PhD) по экономике в Университете Глазго. Экономика образования, экономика труда и прикладная эконометрика."
+  nav: {home: Главная, research: Исследования, teaching: Преподавание, cv: CV}
+  role: ["Аспирант (PhD) по экономике", "Школа бизнеса имени Адама Смита", "Университет Глазго"]
+  bio:
+    - >-
+      Я аспирант (PhD) по экономике в Школе бизнеса имени Адама Смита Университета Глазго.
+      Я изучаю, как сроки и структура образовательных решений, например когда студенты поступают
+      в университет и как они подают заявления, влияют на их дальнейшую карьеру. Кроме того, я
+      разрабатываю эконометрические методы для анализа причинного посредничества (causal mediation),
+      когда канал влияния категориальный, например профессия или отрасль.
+  advisors: "Научные руководители"
+  job_market: "Я на академическом рынке труда %YEAR%."
+  working_papers: "Рабочие статьи"
+  wip: "Текущие проекты"
+  publications: "Публикации"
+  more_research: "Подробнее об исследованиях →"
+  with_word: "совместно с"
+  and_word: "и"
+  status: {draft: "Черновик по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
+  btn: {jmp: "Job market paper", abstract: "Аннотация", cite: "Цитировать", copy: "Скопировать BibTeX", copied: "Скопировано", paper: "Статья", slides: "Слайды", code: "Код", appendix: "Приложение", presentations: "Выступления"}
+  teaser: "Иллюстрация"
+  research_title: "Исследования"
+  teaching_title: "Преподавание"
+  present: "н. в."
+  recognition: "Признание"
+  theme: "Переключить светлую или тёмную тему"
+  language: "Язык"
+  footer: "Школа бизнеса имени Адама Смита, Университет Глазго"
+
+es:
+  prefix: /es
+  name: Trofim Agarkov
+  titles:
+    home: "Trofim Agarkov | Doctorando en Economía, Universidad de Glasgow"
+    research: "Investigación | Trofim Agarkov"
+    teaching: "Docencia | Trofim Agarkov"
+  description: "Trofim Agarkov es doctorando en Economía en la Universidad de Glasgow. Economía de la educación, economía laboral y econometría aplicada."
+  nav: {home: Inicio, research: Investigación, teaching: Docencia, cv: CV}
+  role: ["Doctorando en Economía", "Adam Smith Business School", "Universidad de Glasgow"]
+  bio:
+    - >-
+      Soy doctorando en Economía en la Adam Smith Business School de la Universidad de Glasgow.
+      Estudio cómo el momento y la estructura de las decisiones educativas, como cuándo los
+      estudiantes entran en la universidad y cómo solicitan plaza, influyen en sus carreras
+      posteriores. También desarrollo herramientas econométricas para el análisis de mediación
+      causal cuando el canal es categórico, como la ocupación o el sector.
+  advisors: "Directores de tesis"
+  job_market: "Estoy en el mercado laboral académico %YEAR%."
+  working_papers: "Documentos de trabajo"
+  wip: "Trabajo en curso"
+  publications: "Publicaciones"
+  more_research: "Más sobre mi investigación →"
+  with_word: "con"
+  and_word: "y"
+  status: {draft: "Borrador disponible bajo petición", submitted: "Enviado", rr: "Revisar y reenviar (R&R)", published: "Publicado"}
+  btn: {jmp: "Job market paper", abstract: "Resumen", cite: "Citar", copy: "Copiar BibTeX", copied: "Copiado", paper: "Artículo", slides: "Diapositivas", code: "Código", appendix: "Apéndice", presentations: "Presentaciones"}
+  teaser: "Figura"
+  research_title: "Investigación"
+  teaching_title: "Docencia"
+  present: "actualidad"
+  recognition: "Reconocimientos"
+  theme: "Cambiar entre tema claro y oscuro"
+  language: "Idioma"
+  footer: "Adam Smith Business School, Universidad de Glasgow"

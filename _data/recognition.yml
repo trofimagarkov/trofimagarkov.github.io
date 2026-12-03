@@ -1,0 +1,9 @@
+# Teaching recognition, shown at the bottom of the Teaching page.
+# Leave the list empty ([]) to hide the section. Example entries:
+#
+# - en: Associate Fellow of the Higher Education Academy (AFHEA)
+#   ru: Ассоциированный член Академии высшего образования Великобритании (AFHEA)
+#   es: Associate Fellow de la Higher Education Academy (AFHEA)
+#   year: "2026"
+
+[]

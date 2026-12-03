@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign path = site.data.i18n.paths[page.page_id] -%}
+<html lang="{{ lang }}" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ t.titles[page.page_id] }}</title>
+  <meta name="description" content="{{ t.description }}">
+  {%- for l in site.languages %}
+  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ site.data.i18n[l].prefix }}{{ path }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ path }}">
+  <script>
+    /* Apply the saved theme before the page paints, so there is no flash. */
+    (function () {
+      var theme = "light";
+      try { theme = localStorage.getItem("theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", theme === "dark" ? "dark" : "light");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+
+{% include header.html %}
+
+<div class="layout">
+{% include sidebar.html %}
+
+<main>
+{{ content }}
+</main>
+</div>
+
+<footer class="site-footer">
+  <div>{{ t.name }} · {{ t.footer }}</div>
+</footer>
+
+</body>
+</html>

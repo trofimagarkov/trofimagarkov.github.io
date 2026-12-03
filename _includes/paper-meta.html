@@ -1,0 +1,10 @@
+<div class="paper-meta">
+  {%- if p.coauthors.size > 0 -%}
+    {{ t.with_word }}
+    {% for a in p.coauthors -%}
+      {%- if forloop.last and forloop.length > 1 %} {{ t.and_word }} {% elsif forloop.first == false %}, {% endif -%}
+      <a href="{{ a.url }}">{{ a.name }}</a>
+    {%- endfor %} ·
+  {% endif -%}
+  {{ t.status[p.status] }}{% if p.status_note %} {{ p.status_note }}{% endif %}
+</div>
