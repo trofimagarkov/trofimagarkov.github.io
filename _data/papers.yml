@@ -128,14 +128,14 @@
   links: {}
   presentations: []
   abstract_short: >-
-    Students in England apply to university before knowing their exam grades, holding offers conditional
-    on predicted grades and insuring against missing them. Using newly linked UCAS, exam and school
+    Students in England apply to university before knowing their exam grades, receiving offers based on
+    predicted grades but conditional on the grades they achieve, and insuring against missing them. Using newly linked UCAS, exam and school
     records, I develop a structural model of applications, offers, replies and admission after results,
     to evaluate removing insurance offers, changing the five-application cap, and post-qualification
     admissions.
   abstract: >-
     English students apply to universities before they know their exam grades. They hold up to five
-    applications, receive offers conditional on predicted grades, and choose a firm offer and an
+    applications, receive offers made on the basis of predicted grades but conditional on achieved grades, and choose a firm offer and an
     insurance offer before results; those who miss their conditions may still be admitted at the
     university's discretion or enter Clearing. I develop a structural model of this process, to be
     estimated using GRADE, a new dataset linking UCAS applications to exam records and the National

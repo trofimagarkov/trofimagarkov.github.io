@@ -6,5 +6,5 @@
       <a href="{{ a.url }}">{{ a.name }}</a>
     {%- endfor %} ·
   {% endif -%}
-  {{ t.status[p.status] }}{% if p.status_note %} {{ p.status_note }}{% endif %}
+  {% if p.status == "draft" %}<a href="mailto:{{ site.data.profile.email }}?subject={{ p.title | replace: ' ', '%20' }}">{{ t.status[p.status] }}</a>{% else %}{{ t.status[p.status] }}{% endif %}{% if p.status_note %} {{ p.status_note }}{% endif %}
 </div>
