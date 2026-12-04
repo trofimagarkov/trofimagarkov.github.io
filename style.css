@@ -255,14 +255,14 @@ h1 {
 }
 
 .section-label {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--heading);
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 6px;
-  margin: 32px 0 16px;
+  padding-bottom: 8px;
+  margin: 36px 0 18px;
 }
 
 /* ---------- Bio (home) ---------- */
