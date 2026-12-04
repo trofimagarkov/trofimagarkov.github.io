@@ -41,3 +41,13 @@ document.addEventListener("click", function (e) {
     });
   }
 });
+
+// Close the language menu when clicking elsewhere or pressing Escape
+document.addEventListener("click", function (e) {
+  document.querySelectorAll(".lang-menu[open]").forEach(function (m) {
+    if (!m.contains(e.target)) m.removeAttribute("open");
+  });
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape") document.querySelectorAll(".lang-menu[open]").forEach(function (m) { m.removeAttribute("open"); });
+});

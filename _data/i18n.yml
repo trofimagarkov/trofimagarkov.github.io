@@ -13,6 +13,11 @@ labels:
   ru: RU
   es: ES
 
+names:
+  en: English
+  ru: Русский
+  es: Español
+
 en:
   prefix: ""
   name: Trofim Agarkov
