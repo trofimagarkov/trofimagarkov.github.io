@@ -78,16 +78,26 @@
   presentations: []
   abstract_short: >-
     Does taking a gap year before university cost graduates in the labour market? Using the Next Steps
-    cohort linked to school records, I find that gap-year takers earn about 13% less at age 25, narrowing
-    to about 6% by 32, with the largest penalties for unplanned and non-labour-market gap years.
+    cohort linked to administrative education records, I find that gap-year takers earn 12.7% less at
+    age 25 and 6.6% less at age 32. The differences are largest for unplanned gap years spent outside
+    the labour market, while gaps spent in work or training show little lasting difference.
   abstract: >-
-    This paper examines the association between taking a gap year before higher education and
-    early-career earnings in the UK. Using the Next Steps cohort linked to administrative school
-    records, I compare students who defer university entry with those who enrol immediately, using
-    OLS, matching, and sensitivity analyses. Gap-year takers earn about 13% less at age 25, a gap that
-    narrows to about 6% by age 32. The effects are largest for unplanned
-    and non-labour-market gap years, while labour-market-oriented gap years show little effect. The
-    findings highlight the importance of gap-year type for long-term outcomes.
+    This paper examines the association between taking a gap year before entering higher education and
+    early-career earnings in the UK. Using longitudinal data from the Next Steps cohort of young people in
+    England born in 1989/90, linked to administrative education records, I compare individuals who defer
+    university entry by one year with those who enrol without interruption, distinguishing gap years by
+    labour-market activity and by intentions reported before the gap year. Conditional on a rich set of
+    pre-gap-year characteristics, gap-year participation is associated with weekly earnings that are
+    12.7% lower at age 25 and 6.6% lower at age 32. These pooled estimates, however, conceal substantial
+    heterogeneity. Gap years spent in paid work, training, or apprenticeships show much smaller earnings
+    differences and are not statistically distinguishable from zero by age 32, whereas non-labour-market
+    gaps are associated with larger and more persistent differences. The largest earnings differences are
+    observed for unplanned non-labour-market gaps. Matching techniques yield similar qualitative patterns.
+    Sensitivity analyses indicate that the age-25 estimates are more robust to unobserved selection than
+    the age-32 estimates. Mediation analysis suggests that occupational sorting and employment stability
+    help account for the remaining earnings difference at age 32, while postgraduate attainment plays
+    little role. Overall, treating gap years as a single form of educational delay obscures important
+    differences in subsequent labour-market trajectories.
   bibtex: |-
     @unpublished{agarkov2026gapyear,
       author = {Agarkov, Trofim},
