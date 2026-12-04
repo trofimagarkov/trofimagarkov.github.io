@@ -1,5 +1,6 @@
 # Contact details and links shown in the sidebar on every page.
 email: trofim.agarkov@glasgow.ac.uk
+email_display: Trofim.Agarkov@glasgow.ac.uk   # how the address is shown
 cv: /Trofim_Agarkov_CV.pdf
 photo: /headshot.jpg
 linkedin: https://www.linkedin.com/in/trofimagarkov/
