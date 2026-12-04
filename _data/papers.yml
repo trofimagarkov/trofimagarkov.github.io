@@ -12,8 +12,11 @@
 #   status_note   optional free text after the status, e.g. "R&R at AEJ: Applied"
 #   coauthors     list of name + url
 #   links         paper / slides / code / appendix (leave empty to hide button)
-#   teaser        image path for the Research page, e.g. /img/gap-year.png
-#   teaser_hint   text shown in the placeholder until a teaser exists
+#   figures       list of figures shown under the abstract on the Research page (one or two):
+#                   - src: /img/name.png         (required)
+#                     src_dark: /img/name-dark.png (optional, shown in dark mode)
+#                     caption: "..."              (optional)
+#   teaser_hint   text shown in the placeholder until figures exist
 #   presentations list of strings, most recent first
 #   abstract_short  shorter abstract for the Home page (Research shows the full `abstract`)
 # ============================================================
@@ -32,7 +35,6 @@
     paper: ""
     slides: ""
     code: ""
-  teaser: ""
   teaser_hint: "category contributions in Job Corps"
   presentations: []
   abstract_short: >-
@@ -73,7 +75,6 @@
     paper: ""
     slides: ""
     code: ""
-  teaser: ""
   teaser_hint: "earnings gap by age"
   presentations: []
   abstract_short: >-
