@@ -57,7 +57,14 @@ a:hover { text-decoration: underline; }
 
 /* ---------- Header / navigation ---------- */
 
-.site-header { border-bottom: 2px solid var(--header-rule); }
+.site-header {
+  position: sticky;          /* header stays at the top while scrolling */
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 2px solid var(--header-rule);
+  transition: background-color 0.3s ease;
+}
 
 .site-header .inner {
   max-width: var(--max);
@@ -199,7 +206,7 @@ main > :first-child { margin-top: 0; }
 
 .sidebar {
   position: sticky;
-  top: 24px;
+  top: 96px;                 /* clears the sticky header */
   font-size: 14px;
   line-height: 1.55;
 }
@@ -385,7 +392,7 @@ a.paper-title { color: var(--heading); }
 /* ---------- Small screens ---------- */
 
 @media (max-width: 760px) {
-  .site-header .inner { grid-template-columns: 1fr auto; gap: 10px 16px; }
+  .site-header .inner { grid-template-columns: 1fr auto; gap: 6px 16px; padding: 10px 20px 8px; }
   .site-name { font-size: 21px; }
   .header-tools { grid-column: 2; grid-row: 1; gap: 8px; }
   .site-nav { grid-column: 1 / -1; justify-content: flex-start; gap: 18px; font-size: 16px; }
