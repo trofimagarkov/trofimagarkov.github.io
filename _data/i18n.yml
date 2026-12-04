@@ -42,7 +42,7 @@ en:
   more_research: "More on my research →"
   with_word: "with"
   and_word: "and"
-  status: {draft: "Draft available on request", submitted: "Submitted", rr: "Revise and resubmit", published: "Published"}
+  status: {wip: "In progress", draft: "Draft available on request", submitted: "Submitted", rr: "Revise and resubmit", published: "Published"}
   btn: {jmp: "Job market paper", abstract: "Abstract", cite: "Cite", copy: "Copy BibTeX", copied: "Copied", paper: "Paper", slides: "Slides", code: "Code", appendix: "Appendix", presentations: "Presentations"}
   teaser: "Teaser figure"
   research_title: "Research"
@@ -78,7 +78,7 @@ ru:
   more_research: "Подробнее об исследованиях →"
   with_word: "совместно с"
   and_word: "и"
-  status: {draft: "Рукопись доступна по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
+  status: {wip: "В работе", draft: "Рукопись доступна по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
   btn: {jmp: "Job market paper", abstract: "Аннотация", cite: "Цитировать", copy: "Скопировать BibTeX", copied: "Скопировано", paper: "Статья", slides: "Слайды", code: "Код", appendix: "Приложение", presentations: "Выступления"}
   teaser: "Иллюстрация"
   research_title: "Исследования"
@@ -114,7 +114,7 @@ es:
   more_research: "Más sobre mi investigación →"
   with_word: "con"
   and_word: "y"
-  status: {draft: "Borrador disponible bajo petición", submitted: "Enviado", rr: "Revisar y reenviar (R&R)", published: "Publicado"}
+  status: {wip: "En curso", draft: "Borrador disponible bajo petición", submitted: "Enviado", rr: "Revisar y reenviar (R&R)", published: "Publicado"}
   btn: {jmp: "Job market paper", abstract: "Resumen", cite: "Citar", copy: "Copiar BibTeX", copied: "Copiado", paper: "Artículo", slides: "Diapositivas", code: "Código", appendix: "Apéndice", presentations: "Presentaciones"}
   teaser: "Figura"
   research_title: "Investigación"

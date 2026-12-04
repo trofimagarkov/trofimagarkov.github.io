@@ -38,8 +38,8 @@
     This paper examines the association between taking a gap year before higher education and
     early-career earnings in the UK. Using the Next Steps cohort linked to administrative school
     records, we compare students who defer university entry with those who enrol immediately, using
-    OLS, matching, and sensitivity analyses. Gap-year participation is associated with lower earnings
-    at ages 25 and 32, though the penalty declines over time. The effects are largest for unplanned
+    OLS, matching, and sensitivity analyses. Gap-year takers earn about 13% less at age 25, a gap that
+    narrows to about 6% by age 32. The effects are largest for unplanned
     and non-labour-market gap years, while labour-market-oriented gap years show little effect. The
     findings highlight the importance of gap-year type for long-term outcomes.
   bibtex: |-
@@ -80,6 +80,18 @@
       year   = {2026},
       note   = {Working paper}
     }
+
+- id: ucas-admissions
+  section: wip
+  title: "Uncertainty, Risk and University Admissions in England"
+  coauthors: []
+  status: wip
+  links: {}
+  presentations: []
+  abstract: >-
+    A structural model of university applications and admissions in England's UCAS system, estimated
+    on linked administrative data (GRADE), to measure the risk students face when applying and to
+    evaluate reforms such as post-qualification admissions.
 
 # ---------------- Hidden (not shown on the site) ----------------
 # Set hidden: false to bring any of these back.

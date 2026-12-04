@@ -48,9 +48,11 @@
         - name: {en: Microeconomic Analysis}
           level: ug
         - name: {en: Market Failures and Mechanism Design}
+          level: ug
         - name: {en: Introductory Economics}
           level: ug
         - name: {en: Introductory Statistics}
+          level: ug
         - name: {en: Bayesian Data Analysis}
           level: pg
 

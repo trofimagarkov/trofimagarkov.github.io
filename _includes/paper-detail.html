@@ -1,4 +1,4 @@
-<article class="research-entry">
+<article class="research-entry{% if p.section == "wip" %} no-teaser{% endif %}">
   <div>
     <div class="paper-title">{% if p.links.paper and p.links.paper != "" %}<a class="paper-title" href="{{ p.links.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
     {% include paper-meta.html %}
@@ -22,6 +22,7 @@
     </div>
     {%- endif %}
   </div>
+  {%- unless p.section == "wip" %}
   <div>
     {%- if p.teaser and p.teaser != "" %}
     <img class="teaser" src="{{ p.teaser }}" alt="">
@@ -29,4 +30,5 @@
     <div class="teaser-placeholder">{{ t.teaser }}<br>({{ p.teaser_hint }})</div>
     {%- endif %}
   </div>
+  {%- endunless %}
 </article>
