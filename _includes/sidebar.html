@@ -1,6 +1,6 @@
 {%- assign profile = site.data.profile -%}
 <aside class="sidebar">
-  <img src="{{ profile.photo }}" alt="{{ t.name }}" class="sidebar-photo">
+  <a href="{{ t.prefix }}/" class="sidebar-photo-link" aria-label="{{ t.nav.home }}"><img src="{{ profile.photo }}" alt="{{ t.name }}" class="sidebar-photo"></a>
   <div class="sidebar-name">{{ t.name }}</div>
   <p class="sidebar-role">{% for line in t.role %}{{ line }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
   <ul class="sidebar-links">

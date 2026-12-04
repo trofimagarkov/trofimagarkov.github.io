@@ -219,6 +219,10 @@ main > :first-child { margin-top: 0; }
   display: block;
 }
 
+.sidebar-photo-link { display: block; }
+.sidebar-photo-link:hover .sidebar-photo { opacity: 0.92; }
+@media (max-width: 760px) { .sidebar-photo-link { grid-row: span 3; } }
+
 .sidebar-name {
   font-size: 25px;
   font-weight: 600;
