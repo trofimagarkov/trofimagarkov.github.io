@@ -4,7 +4,7 @@
   <p>{{ p.abstract }}</p>
 
   {%- if p.figures and p.figures.size > 0 %}
-  <div class="figures figures-{{ p.figures.size }}">
+  <div class="figures figures-{{ p.figures.size }}{% if p.figure_size %} figures-{{ p.figure_size }}{% endif %}">
     {%- for f in p.figures %}
     <figure>
       <img class="fig-img{% if f.src_dark %} fig-light{% endif %}" src="{{ f.src }}" alt="{{ f.alt | default: p.title }}" loading="lazy">

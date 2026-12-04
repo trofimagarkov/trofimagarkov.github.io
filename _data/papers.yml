@@ -16,6 +16,7 @@
 #                   - src: /img/name.png         (required)
 #                     src_dark: /img/name-dark.png (optional, shown in dark mode)
 #                     caption: "..."              (optional)
+#   figure_size   optional: medium = one figure centred at 70% width
 #   teaser_hint   text shown in the placeholder until figures exist
 #   presentations list of strings, most recent first
 #   abstract_short  shorter abstract for the Home page (Research shows the full `abstract`)
@@ -36,6 +37,11 @@
     slides: ""
     code: ""
   teaser_hint: "category contributions in Job Corps"
+  figure_size: medium
+  figures:
+    - src: /img/mediation-light.png
+      src_dark: /img/mediation-dark.png
+      alt: "Bar chart comparing the usual and centred split of Job Corps' $11 indirect effect across credential categories"
   presentations: []
   abstract_short: >-
     Which categories of a mediator, such as occupation, credentials or sector, carry a programme's
@@ -76,6 +82,13 @@
     slides: ""
     code: ""
   teaser_hint: "earnings gap by age"
+  figures:
+    - src: /img/gap-year-model-light.png
+      src_dark: /img/gap-year-model-dark.png
+      alt: "Model sketch of wage profiles with and without a gap year"
+    - src: /img/gap-year-evidence-light.png
+      src_dark: /img/gap-year-evidence-dark.png
+      alt: "Estimated earnings gaps at ages 25 and 32 for working and non-working gap years"
   presentations: []
   abstract_short: >-
     Does taking a gap year before university cost graduates in the labour market? Using the Next Steps

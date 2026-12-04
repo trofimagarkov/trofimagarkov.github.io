@@ -336,6 +336,7 @@ a.paper-title { color: var(--heading); }
 .figures { display: grid; gap: 16px; margin: 4px 0 16px; }
 .figures-1 { grid-template-columns: minmax(0, 1fr); max-width: 640px; }
 .figures-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.figures-medium { max-width: 70%; margin-left: auto; margin-right: auto; }
 .figures figure { margin: 0; }
 .fig-img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .fig-dark { display: none; }
@@ -419,4 +420,5 @@ a.paper-title { color: var(--heading); }
   .sidebar-name { margin-top: 0; font-size: 21px; }
   .sidebar-links { border-top: none; padding-top: 0; }
   .figures-2 { grid-template-columns: minmax(0, 1fr); }
+  .figures-medium { max-width: 100%; }
 }
