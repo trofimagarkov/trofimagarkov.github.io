@@ -15,45 +15,17 @@
 #   teaser        image path for the Research page, e.g. /img/gap-year.png
 #   teaser_hint   text shown in the placeholder until a teaser exists
 #   presentations list of strings, most recent first
+#   abstract_short  shorter abstract for the Home page (Research shows the full `abstract`)
 # ============================================================
-
-- id: gapyear
-  section: working
-  title: "The Cost of a Gap Year: Education Delay and Career Outcomes"
-  coauthors:
-    - name: Anwen Zhang
-      url: https://www.gla.ac.uk/schools/business/staff/anwenzhang/
-    - name: Santiago Montoya-Blandón
-      url: https://www.smontoyablandon.com/
-  status: draft
-  jmp: false
-  links:
-    paper: ""
-    slides: ""
-    code: ""
-  teaser: ""
-  teaser_hint: "earnings gap by age"
-  presentations: []
-  abstract: >-
-    This paper examines the association between taking a gap year before higher education and
-    early-career earnings in the UK. Using the Next Steps cohort linked to administrative school
-    records, we compare students who defer university entry with those who enrol immediately, using
-    OLS, matching, and sensitivity analyses. Gap-year takers earn about 13% less at age 25, a gap that
-    narrows to about 6% by age 32. The effects are largest for unplanned
-    and non-labour-market gap years, while labour-market-oriented gap years show little effect. The
-    findings highlight the importance of gap-year type for long-term outcomes.
-  bibtex: |-
-    @unpublished{agarkov2026gapyear,
-      author = {Agarkov, Trofim and Zhang, Anwen and Montoya-Blandón, Santiago},
-      title  = {The Cost of a Gap Year: Education Delay and Career Outcomes},
-      year   = {2026},
-      note   = {Working paper}
-    }
 
 - id: mediation
   section: working
   title: "Making Sense of Nominal Mediators: Category Contributions to Indirect Effects"
   coauthors: []
+  # Co-author hidden for now. To restore:
+  # coauthors:
+  #   - name: Santiago Montoya-Blandón
+  #     url: https://www.smontoyablandon.com/
   status: draft
   jmp: false
   links:
@@ -63,6 +35,12 @@
   teaser: ""
   teaser_hint: "category contributions in Job Corps"
   presentations: []
+  abstract_short: >-
+    Which categories of a mediator, such as occupation, credentials or sector, carry a programme's
+    indirect effect? I propose centred category contributions that add up to the indirect effect, have a
+    causal interpretation without cross-world assumptions, and come with debiased machine-learning
+    estimators. In Job Corps, combined academic and vocational credentials account for about half of the
+    programme's indirect effect on earnings.
   abstract: >-
     Which categories of a mediator, such as occupation, credentials or sector, carry a programme's
     indirect effect? The usual category-by-category split depends on where zero sits on the outcome
@@ -79,17 +57,70 @@
       note   = {Working paper}
     }
 
+- id: gapyear
+  section: working
+  title: "The Cost of a Gap Year: Education Delay and Career Outcomes"
+  coauthors: []
+  # Co-authors hidden for now. To restore, replace the line above with:
+  # coauthors:
+  #   - name: Anwen Zhang
+  #     url: https://www.gla.ac.uk/schools/business/staff/anwenzhang/
+  #   - name: Santiago Montoya-Blandón
+  #     url: https://www.smontoyablandon.com/
+  status: draft
+  jmp: false
+  links:
+    paper: ""
+    slides: ""
+    code: ""
+  teaser: ""
+  teaser_hint: "earnings gap by age"
+  presentations: []
+  abstract_short: >-
+    Does taking a gap year before university cost graduates in the labour market? Using the Next Steps
+    cohort linked to school records, I find that gap-year takers earn about 13% less at age 25, narrowing
+    to about 6% by 32, with the largest penalties for unplanned and non-labour-market gap years.
+  abstract: >-
+    This paper examines the association between taking a gap year before higher education and
+    early-career earnings in the UK. Using the Next Steps cohort linked to administrative school
+    records, I compare students who defer university entry with those who enrol immediately, using
+    OLS, matching, and sensitivity analyses. Gap-year takers earn about 13% less at age 25, a gap that
+    narrows to about 6% by age 32. The effects are largest for unplanned
+    and non-labour-market gap years, while labour-market-oriented gap years show little effect. The
+    findings highlight the importance of gap-year type for long-term outcomes.
+  bibtex: |-
+    @unpublished{agarkov2026gapyear,
+      author = {Agarkov, Trofim},
+      title  = {The Cost of a Gap Year: Education Delay and Career Outcomes},
+      year   = {2026},
+      note   = {Working paper}
+    }
+
 - id: ucas-admissions
   section: wip
-  title: "Uncertainty, Risk and University Admissions in England"
+  title: "Applying Under Uncertainty: Insurance, Choice Limits and Post-Qualification Admissions in England"
   coauthors: []
   status: wip
   links: {}
   presentations: []
+  abstract_short: >-
+    Students in England apply to university before knowing their exam grades, holding offers conditional
+    on predicted grades and insuring against missing them. Using newly linked UCAS, exam and school
+    records, I develop a structural model of applications, offers, replies and admission after results,
+    to evaluate removing insurance offers, changing the five-application cap, and post-qualification
+    admissions.
   abstract: >-
-    A structural model of university applications and admissions in England's UCAS system, estimated
-    on linked administrative data (GRADE), to measure the risk students face when applying and to
-    evaluate reforms such as post-qualification admissions.
+    English students apply to universities before they know their exam grades. They hold up to five
+    applications, receive offers conditional on predicted grades, and choose a firm offer and an
+    insurance offer before results; those who miss their conditions may still be admitted at the
+    university's discretion or enter Clearing. I develop a structural model of this process, to be
+    estimated using GRADE, a new dataset linking UCAS applications to exam records and the National
+    Pupil Database for all English applicants. Students choose portfolios knowing their ability, their
+    tastes and a noisy signal of how universities will read their applications; universities make offers
+    by ranking applicants and decide whom to admit after results. I use the model to measure the value
+    of insurance offers, the effect of changing the five-application cap, and the consequences of moving
+    to post-qualification admissions, with particular attention to students from disadvantaged
+    backgrounds.
 
 # ---------------- Hidden (not shown on the site) ----------------
 # Set hidden: false to bring any of these back.

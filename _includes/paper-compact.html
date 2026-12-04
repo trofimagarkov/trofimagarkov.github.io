@@ -9,7 +9,7 @@
     {%- if p.links.code and p.links.code != "" %}<a class="btn" href="{{ p.links.code }}">{{ t.btn.code }}</a>{% endif %}
     {%- if p.bibtex %}<button class="btn" type="button" data-toggle="bib-{{ p.id }}" aria-expanded="false">{{ t.btn.cite }}</button>{% endif %}
   </div>
-  <div class="paper-panel" id="abs-{{ p.id }}">{{ p.abstract }}</div>
+  <div class="paper-panel" id="abs-{{ p.id }}">{{ p.abstract_short | default: p.abstract }}</div>
   {%- if p.bibtex %}
   <div class="paper-panel" id="bib-{{ p.id }}">
     <pre id="bibtex-{{ p.id }}">{{ p.bibtex | escape }}</pre>

@@ -27,4 +27,17 @@ layout: default
   {%- endif %}
 {%- endfor %}
 
+{%- assign shown_wip = 0 -%}
+{%- for p in site.data.papers -%}
+  {%- if p.section == "wip" and p.hidden != true -%}{%- assign shown_wip = shown_wip | plus: 1 -%}{%- endif -%}
+{%- endfor %}
+{%- if shown_wip > 0 %}
+<div class="section-label">{{ t.wip }}</div>
+{%- for p in site.data.papers %}
+  {%- if p.section == "wip" and p.hidden != true %}
+  {% include paper-compact.html %}
+  {%- endif %}
+{%- endfor %}
+{%- endif %}
+
 <p class="more-link"><a href="{{ t.prefix }}/research/">{{ t.more_research }}</a></p>
