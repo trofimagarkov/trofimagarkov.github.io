@@ -31,10 +31,10 @@ en:
   bio:
     - >-
       I am a PhD candidate in Economics at the Adam Smith Business School, University of Glasgow.
-      My research is in labour economics and the economics of education, and studies how
-      educational choices shape careers. I also work on econometric methods for causal
-      mediation analysis.
-  advisors: "Advisors"
+      My research interests lie in labour economics, the economics of education and applied
+      econometrics. I study how educational decisions shape long-term labour market outcomes
+      and develop econometric methods for causal mediation analysis.
+  advisors: "Supervisors"
   job_market: "I am on the %YEAR% job market."
   working_papers: "Working papers"
   wip: "Work in progress"
@@ -49,6 +49,7 @@ en:
   teaching_title: "Teaching"
   present: "present"
   recognition: "Recognition"
+  levels: {access: "Access (pre-degree)", ug: "Undergraduate", pg: "Postgraduate"}
   theme: "Switch light or dark theme"
   language: "Language"
   footer: "Adam Smith Business School, University of Glasgow"
@@ -66,9 +67,9 @@ ru:
   bio:
     - >-
       Я аспирант (PhD) по экономике в Школе бизнеса имени Адама Смита Университета Глазго.
-      Мои исследования относятся к экономике труда и экономике образования и посвящены тому,
-      как образовательные решения влияют на карьеру. Кроме того, я занимаюсь эконометрическими
-      методами анализа причинного посредничества (causal mediation analysis).
+      Мои научные интересы — экономика труда, экономика образования и прикладная эконометрика.
+      Я изучаю, как образовательные решения влияют на долгосрочные результаты на рынке труда,
+      и разрабатываю эконометрические методы каузального медиационного анализа.
   advisors: "Научные руководители"
   job_market: "Я на академическом рынке труда %YEAR%."
   working_papers: "Рабочие статьи"
@@ -77,13 +78,14 @@ ru:
   more_research: "Подробнее об исследованиях →"
   with_word: "совместно с"
   and_word: "и"
-  status: {draft: "Черновик по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
+  status: {draft: "Рукопись доступна по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
   btn: {jmp: "Job market paper", abstract: "Аннотация", cite: "Цитировать", copy: "Скопировать BibTeX", copied: "Скопировано", paper: "Статья", slides: "Слайды", code: "Код", appendix: "Приложение", presentations: "Выступления"}
   teaser: "Иллюстрация"
   research_title: "Исследования"
   teaching_title: "Преподавание"
   present: "н. в."
   recognition: "Признание"
+  levels: {access: "Подготовительная программа", ug: "Бакалавриат", pg: "Магистратура"}
   theme: "Переключить светлую или тёмную тему"
   language: "Язык"
   footer: "Школа бизнеса имени Адама Смита, Университет Глазго"
@@ -101,9 +103,9 @@ es:
   bio:
     - >-
       Soy doctorando en Economía en la Adam Smith Business School de la Universidad de Glasgow.
-      Mi investigación se centra en la economía laboral y la economía de la educación, y estudia
-      cómo las decisiones educativas influyen en las trayectorias profesionales. También trabajo
-      en métodos econométricos para el análisis de mediación causal.
+      Mis intereses de investigación son la economía laboral, la economía de la educación y la
+      econometría aplicada. Estudio cómo las decisiones educativas influyen en los resultados
+      laborales a largo plazo y desarrollo métodos econométricos para el análisis de mediación causal.
   advisors: "Directores de tesis"
   job_market: "Estoy en el mercado laboral académico %YEAR%."
   working_papers: "Documentos de trabajo"
@@ -119,6 +121,7 @@ es:
   teaching_title: "Docencia"
   present: "actualidad"
   recognition: "Reconocimientos"
+  levels: {access: "Acceso (preuniversitario)", ug: "Grado", pg: "Posgrado"}
   theme: "Cambiar entre tema claro y oscuro"
   language: "Idioma"
   footer: "Adam Smith Business School, Universidad de Glasgow"

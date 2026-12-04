@@ -14,9 +14,12 @@ layout: default
       <span><span class="role-title">{{ r.title[lang] | default: r.title.en }}</span>{% if unit and unit != "" %} <span class="role-place">· {{ unit }}</span>{% endif %}</span>
       <span class="role-dates">{{ r.from }} – {% if r.to == "present" %}{{ t.present }}{% else %}{{ r.to }}{% endif %}</span>
     </div>
+    {%- if r.note %}
+    <p class="role-note">{{ r.note[lang] | default: r.note.en }}</p>
+    {%- endif %}
     <ul>
       {%- for c in r.courses %}
-      <li>{% if c.code %}{{ c.code }} · {% endif %}{{ c.name[lang] | default: c.name.en }}{% if c.slides %} · <a href="{{ c.slides }}">{{ t.btn.slides }}</a>{% endif %}</li>
+      <li>{% if c.code %}{{ c.code }} · {% endif %}{{ c.name[lang] | default: c.name.en }}{% if c.level %} <span class="level-tag">{{ t.levels[c.level] }}</span>{% endif %}{% if c.slides %} · <a href="{{ c.slides }}">{{ t.btn.slides }}</a>{% endif %}</li>
       {%- endfor %}
     </ul>
   </div>

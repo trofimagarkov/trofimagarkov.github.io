@@ -37,7 +37,7 @@
   abstract: >-
     This paper examines the association between taking a gap year before higher education and
     early-career earnings in the UK. Using the Next Steps cohort linked to administrative school
-    records, I compare students who defer university entry with those who enrol immediately, using
+    records, we compare students who defer university entry with those who enrol immediately, using
     OLS, matching, and sensitivity analyses. Gap-year participation is associated with lower earnings
     at ages 25 and 32, though the penalty declines over time. The effects are largest for unplanned
     and non-labour-market gap years, while labour-market-oriented gap years show little effect. The
@@ -67,7 +67,7 @@
   presentations: []
   abstract: >-
     This paper develops a parametric framework for causal mediation analysis with nominal categorical
-    mediators, such as occupation, education, or sector. Building on Imai et al. (2010), I derive
+    mediators, such as occupation, education, or sector. Building on Imai et al. (2010), we derive
     closed-form expressions for the direct and indirect effects on the natural outcome scale, with the
     indirect effect decomposed additively by mediator category. The paper also clarifies the
     relationship with inverse odds ratio weighting, highlighting its strengths and limitations.

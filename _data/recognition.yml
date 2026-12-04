@@ -1,9 +1,9 @@
 # Teaching recognition, shown at the bottom of the Teaching page.
-# Leave the list empty ([]) to hide the section. Example entries:
-#
-# - en: Associate Fellow of the Higher Education Academy (AFHEA)
-#   ru: Ассоциированный член Академии высшего образования Великобритании (AFHEA)
-#   es: Associate Fellow de la Higher Education Academy (AFHEA)
-#   year: "2026"
+# Leave the list empty ([]) to hide the section.
+# Note: the RET Associate Fellowship is a University of Glasgow award; it is NOT
+# Advance HE AFHEA, so do not describe it with the AFHEA postnominal.
 
-[]
+- en: Associate Fellow, Recognising Excellence in Teaching (RET), University of Glasgow
+  ru: Ассоциированный член программы Recognising Excellence in Teaching (RET), Университет Глазго
+  es: Associate Fellow, programa Recognising Excellence in Teaching (RET), Universidad de Glasgow
+  year: "2025"
