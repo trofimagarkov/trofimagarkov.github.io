@@ -49,7 +49,7 @@ en:
   teaching_title: "Teaching"
   present: "present"
   recognition: "Recognition"
-  levels: {access: "Access (pre-degree)", ug: "Undergraduate", pg: "Postgraduate"}
+  levels: {access: "Pre-UG", ug: "UG", pg: "PG"}
   theme: "Switch light or dark theme"
   language: "Language"
   footer: "Adam Smith Business School, University of Glasgow"
