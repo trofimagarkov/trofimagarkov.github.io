@@ -52,10 +52,8 @@
 
 - id: mediation
   section: working
-  title: "Exact Parametric Causal Mediation Analysis with a Categorical Mediator"
-  coauthors:
-    - name: Santiago Montoya-Blandón
-      url: https://www.smontoyablandon.com/
+  title: "Making Sense of Nominal Mediators: Category Contributions to Indirect Effects"
+  coauthors: []
   status: draft
   jmp: false
   links:
@@ -63,20 +61,20 @@
     slides: ""
     code: ""
   teaser: ""
-  teaser_hint: "indirect effect by mediator category"
+  teaser_hint: "category contributions in Job Corps"
   presentations: []
   abstract: >-
-    This paper develops a parametric framework for causal mediation analysis with nominal categorical
-    mediators, such as occupation, education, or sector. Building on Imai et al. (2010), we derive
-    closed-form expressions for the direct and indirect effects on the natural outcome scale, with the
-    indirect effect decomposed additively by mediator category. The paper also clarifies the
-    relationship with inverse odds ratio weighting, highlighting its strengths and limitations.
-    Simulations show that the proposed approach performs well, especially when treatment-mediator
-    interactions are present.
+    Which categories of a mediator, such as occupation, credentials or sector, carry a programme's
+    indirect effect? The usual category-by-category split depends on where zero sits on the outcome
+    scale, and who moved where is not identified. I propose centred contributions: the change in each
+    category's share, valued at its mean outcome relative to the control group's mix. They add up to
+    the indirect effect, have a causal interpretation without cross-world assumptions, and come with
+    debiased machine-learning estimators and a sensitivity analysis. In Job Corps, combined academic
+    and vocational credentials account for about half of the programme's indirect effect on earnings.
   bibtex: |-
-    @unpublished{agarkov2026mediation,
-      author = {Agarkov, Trofim and Montoya-Blandón, Santiago},
-      title  = {Exact Parametric Causal Mediation Analysis with a Categorical Mediator},
+    @unpublished{agarkov2026nominal,
+      author = {Agarkov, Trofim},
+      title  = {Making Sense of Nominal Mediators: Category Contributions to Indirect Effects},
       year   = {2026},
       note   = {Working paper}
     }
