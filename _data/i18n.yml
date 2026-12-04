@@ -31,9 +31,9 @@ en:
   bio:
     - >-
       I am a PhD candidate in Economics at the Adam Smith Business School, University of Glasgow.
-      I study how the timing and structure of educational decisions, such as when students enter
-      university and how they apply, shape their later careers. I also develop econometric tools for
-      causal mediation analysis when the channel is categorical, such as occupation or sector.
+      My research is in labour economics and the economics of education, and studies how
+      educational choices shape careers. I also work on econometric methods for causal
+      mediation analysis.
   advisors: "Advisors"
   job_market: "I am on the %YEAR% job market."
   working_papers: "Working papers"
@@ -66,10 +66,9 @@ ru:
   bio:
     - >-
       Я аспирант (PhD) по экономике в Школе бизнеса имени Адама Смита Университета Глазго.
-      Я изучаю, как сроки и структура образовательных решений, например когда студенты поступают
-      в университет и как они подают заявления, влияют на их дальнейшую карьеру. Кроме того, я
-      разрабатываю эконометрические методы для анализа причинного посредничества (causal mediation),
-      когда канал влияния категориальный, например профессия или отрасль.
+      Мои исследования относятся к экономике труда и экономике образования и посвящены тому,
+      как образовательные решения влияют на карьеру. Кроме того, я занимаюсь эконометрическими
+      методами анализа причинного посредничества (causal mediation analysis).
   advisors: "Научные руководители"
   job_market: "Я на академическом рынке труда %YEAR%."
   working_papers: "Рабочие статьи"
@@ -102,10 +101,9 @@ es:
   bio:
     - >-
       Soy doctorando en Economía en la Adam Smith Business School de la Universidad de Glasgow.
-      Estudio cómo el momento y la estructura de las decisiones educativas, como cuándo los
-      estudiantes entran en la universidad y cómo solicitan plaza, influyen en sus carreras
-      posteriores. También desarrollo herramientas econométricas para el análisis de mediación
-      causal cuando el canal es categórico, como la ocupación o el sector.
+      Mi investigación se centra en la economía laboral y la economía de la educación, y estudia
+      cómo las decisiones educativas influyen en las trayectorias profesionales. También trabajo
+      en métodos econométricos para el análisis de mediación causal.
   advisors: "Directores de tesis"
   job_market: "Estoy en el mercado laboral académico %YEAR%."
   working_papers: "Documentos de trabajo"
