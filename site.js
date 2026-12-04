@@ -23,8 +23,15 @@ document.addEventListener("click", function (e) {
   if (btn) {
     var panel = document.getElementById(btn.getAttribute("data-toggle"));
     if (!panel) return;
-    var open = panel.classList.toggle("open");
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    var willOpen = !panel.classList.contains("open");
+    // At most one panel open per paper: close the others first
+    var paper = btn.closest(".paper, .research-entry");
+    if (willOpen && paper) {
+      paper.querySelectorAll(".paper-panel.open").forEach(function (p) { p.classList.remove("open"); });
+      paper.querySelectorAll("[data-toggle][aria-expanded='true']").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+    }
+    panel.classList.toggle("open", willOpen);
+    btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
     return;
   }
 
