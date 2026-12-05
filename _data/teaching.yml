@@ -19,7 +19,7 @@
     - title:
         en: Course Instructor
         ru: Преподаватель курса
-        es: Profesor responsable del curso
+        es: Profesor responsable de la asignatura
       unit:
         en: Access to Higher Education programme
         ru: программа Access to Higher Education
@@ -29,7 +29,7 @@
       note:
         en: Full responsibility for the course, including curriculum, lectures, assessment design and marking.
         ru: Полная ответственность за курс, включая программу, лекции, разработку заданий и оценивание.
-        es: Responsabilidad completa del curso, incluidos el temario, las clases, el diseño de la evaluación y la corrección.
+        es: Responsabilidad completa de la asignatura, incluidos el temario, las clases, el diseño de la evaluación y la corrección.
       courses:
         - name: {en: "Access: Economics"}
           level: access

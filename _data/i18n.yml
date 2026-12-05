@@ -74,12 +74,12 @@ ru:
       Я аспирант (PhD) по экономике в Школе бизнеса имени Адама Смита Университета Глазго.
       Мои научные интересы — экономика труда, экономика образования и прикладная эконометрика.
     - >-
-      Я изучаю, как люди принимают решения об образовании и как эти решения влияют на их карьеру.
+      Я изучаю, как люди выбирают высшее образование и как эти решения влияют на их карьеру.
       Также я разрабатываю эконометрические методы причинно-следственного анализа, прежде всего
-      для медиационного анализа.
+      для анализа медиации.
     - >-
       Преподавание — важная часть моей академической работы. Я преподавал экономику и статистику
-      на бакалавриате и в магистратуре, а сейчас веду курс по экономике в программе Access to
+      на программах бакалавриата и магистратуры, а сейчас веду курс по экономике в программе Access to
       Higher Education.
   advisors: "Научные руководители"
   job_market: "Я на академическом рынке труда %YEAR%."
@@ -122,24 +122,24 @@ es:
       especial atención al análisis de mediación.
     - >-
       La docencia es una parte importante de mi trabajo académico. He impartido economía y estadística
-      en grado y posgrado, y actualmente dirijo un curso de economía en el programa Access to Higher
-      Education.
+      en grado y máster, y actualmente soy responsable de una asignatura de economía en el programa
+      Access to Higher Education.
   advisors: "Directores de tesis"
   job_market: "Estoy en el mercado laboral académico %YEAR%."
   working_papers: "Documentos de trabajo"
-  wip: "Trabajo en curso"
+  wip: "Investigación en curso"
   publications: "Publicaciones"
   more_research: "Más sobre mi investigación →"
   with_word: "con"
   and_word: "y"
-  status: {wip: "En curso", draft: "Borrador disponible bajo petición", submitted: "Enviado", rr: "Revisar y reenviar (R&R)", published: "Publicado"}
-  btn: {jmp: "Job market paper", abstract: "Resumen", cite: "Citar", copy: "Copiar BibTeX", copied: "Copiado", paper: "Artículo", slides: "Diapositivas", code: "Código", appendix: "Apéndice", presentations: "Presentaciones"}
+  status: {wip: "En curso", draft: "Borrador disponible a petición", submitted: "En revisión", rr: "Revisar y reenviar (R&R)", published: "Publicado"}
+  btn: {jmp: "Job market paper", abstract: "Resumen", cite: "Citar", copy: "Copiar BibTeX", copied: "Copiado", paper: "Artículo", slides: "Diapositivas", code: "Código", appendix: "Apéndice", presentations: "Ponencias"}
   teaser: "Figura"
   research_title: "Investigación"
   teaching_title: "Docencia"
   present: "actualidad"
-  recognition: "Reconocimientos"
-  levels: {access: "Acceso (preuniversitario)", ug: "Grado", pg: "Posgrado"}
+  recognition: "Premios y reconocimientos"
+  levels: {access: "Acceso", ug: "Grado", pg: "Máster"}
   theme: "Cambiar entre tema claro y oscuro"
   language: "Idioma"
   footer: "Adam Smith Business School, Universidad de Glasgow"
