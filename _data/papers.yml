@@ -155,9 +155,6 @@
   status: wip
   links: {}
   presentations: []
-  abstract_short: >-
-    A test of whether a treatment works only through a continuous, possibly confounded mediator, and a
-    lower bound on how steep the outcome's response must be for that to hold.
   abstract: >-
     Does a randomised treatment affect an outcome only through a measured mediator? When the mediator
     is continuous and may be confounded with the outcome, this hypothesis has no testable implications
