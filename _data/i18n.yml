@@ -31,9 +31,14 @@ en:
   bio:
     - >-
       I am a PhD candidate in Economics at the Adam Smith Business School, University of Glasgow.
-      My research interests lie in labour economics, the economics of education and applied
-      econometrics. I study how educational decisions shape long-term labour market outcomes
-      and develop econometric methods for causal mediation analysis.
+      My research interests lie in labour economics, the economics of education and applied econometrics.
+    - >-
+      I study how individuals make educational choices and how these choices shape their careers.
+      I also develop econometric methods for causal inference, with a focus on mediation analysis.
+    - >-
+      Teaching is an important part of my academic work. I have taught economics and statistics at
+      undergraduate and postgraduate levels, and currently lead an economics course on the Access to
+      Higher Education programme.
   advisors: "Supervisors"
   job_market: "I am on the %YEAR% job market."
   working_papers: "Working papers"
@@ -68,8 +73,14 @@ ru:
     - >-
       Я аспирант (PhD) по экономике в Школе бизнеса имени Адама Смита Университета Глазго.
       Мои научные интересы — экономика труда, экономика образования и прикладная эконометрика.
-      Я изучаю, как образовательные решения влияют на долгосрочные результаты на рынке труда,
-      и разрабатываю эконометрические методы каузального медиационного анализа.
+    - >-
+      Я изучаю, как люди принимают решения об образовании и как эти решения влияют на их карьеру.
+      Также я разрабатываю эконометрические методы причинно-следственного анализа, прежде всего
+      для медиационного анализа.
+    - >-
+      Преподавание — важная часть моей академической работы. Я преподавал экономику и статистику
+      на бакалавриате и в магистратуре, а сейчас веду курс по экономике в программе Access to
+      Higher Education.
   advisors: "Научные руководители"
   job_market: "Я на академическом рынке труда %YEAR%."
   working_papers: "Рабочие статьи"
@@ -104,8 +115,15 @@ es:
     - >-
       Soy doctorando en Economía en la Adam Smith Business School de la Universidad de Glasgow.
       Mis intereses de investigación son la economía laboral, la economía de la educación y la
-      econometría aplicada. Estudio cómo las decisiones educativas influyen en los resultados
-      laborales a largo plazo y desarrollo métodos econométricos para el análisis de mediación causal.
+      econometría aplicada.
+    - >-
+      Estudio cómo las personas toman decisiones educativas y cómo estas decisiones influyen en sus
+      carreras profesionales. También desarrollo métodos econométricos de inferencia causal, con
+      especial atención al análisis de mediación.
+    - >-
+      La docencia es una parte importante de mi trabajo académico. He impartido economía y estadística
+      en grado y posgrado, y actualmente dirijo un curso de economía en el programa Access to Higher
+      Education.
   advisors: "Directores de tesis"
   job_market: "Estoy en el mercado laboral académico %YEAR%."
   working_papers: "Documentos de trabajo"
