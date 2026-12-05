@@ -422,3 +422,6 @@ a.paper-title { color: var(--heading); }
   .figures-2 { grid-template-columns: minmax(0, 1fr); }
   .figures-medium { max-width: 100%; }
 }
+
+/* hover bridge so the pointer can travel from the button to the dropdown */
+.lang-menu ul::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }

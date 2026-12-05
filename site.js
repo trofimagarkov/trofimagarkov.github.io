@@ -58,3 +58,14 @@ document.addEventListener("click", function (e) {
 document.addEventListener("keydown", function (e) {
   if (e.key === "Escape") document.querySelectorAll(".lang-menu[open]").forEach(function (m) { m.removeAttribute("open"); });
 });
+
+// Language menu opens on hover for mouse users; click/tap still works everywhere
+if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  document.querySelectorAll(".lang-menu").forEach(function (m) {
+    var t;
+    m.addEventListener("mouseenter", function () { clearTimeout(t); m.setAttribute("open", ""); });
+    m.addEventListener("mouseleave", function () { t = setTimeout(function () { m.removeAttribute("open"); }, 150); });
+    // a click while hovering shouldn't toggle it shut
+    m.querySelector("summary").addEventListener("click", function (e) { if (m.matches(":hover")) e.preventDefault(); });
+  });
+}
