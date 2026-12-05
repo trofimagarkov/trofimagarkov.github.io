@@ -55,6 +55,7 @@ en:
   present: "present"
   recognition: "Recognition"
   levels: {access: "Pre-UG", ug: "UG", pg: "PG"}
+  levels_full: {access: "Pre-undergraduate (SCQF level 7)", ug: "Undergraduate", pg: "Postgraduate"}
   theme: "Switch light or dark theme"
   language: "Language"
   footer: "Adam Smith Business School, University of Glasgow"
@@ -97,6 +98,7 @@ ru:
   present: "н. в."
   recognition: "Награды и достижения"
   levels: {access: "Довуз.", ug: "Бак.", pg: "Маг."}
+  levels_full: {access: "Довузовская подготовка (SCQF, уровень 7)", ug: "Бакалавриат", pg: "Магистратура"}
   theme: "Переключить светлую или тёмную тему"
   language: "Язык"
   footer: "Школа бизнеса имени Адама Смита, Университет Глазго"
@@ -140,6 +142,7 @@ es:
   present: "actualidad"
   recognition: "Premios y reconocimientos"
   levels: {access: "Acceso", ug: "Grado", pg: "Máster"}
+  levels_full: {access: "Preuniversitario (SCQF, nivel 7)", ug: "Estudios de grado", pg: "Estudios de máster"}
   theme: "Cambiar entre tema claro y oscuro"
   language: "Idioma"
   footer: "Adam Smith Business School, Universidad de Glasgow"

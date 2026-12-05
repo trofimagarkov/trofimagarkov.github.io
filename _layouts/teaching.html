@@ -19,7 +19,7 @@ layout: default
     {%- endif %}
     <ul>
       {%- for c in r.courses %}
-      <li>{% if c.code %}{{ c.code }} · {% endif %}{{ c.name[lang] | default: c.name.en }}{% if c.level %} <span class="level-tag">{{ t.levels[c.level] }}</span>{% endif %}{% if c.slides %} · <a href="{{ c.slides }}">{{ t.btn.slides }}</a>{% endif %}</li>
+      <li>{% if c.code %}{{ c.code }} · {% endif %}{{ c.name[lang] | default: c.name.en }}{% if c.level %} <span class="level-tag" tabindex="0" data-tip="{{ t.levels_full[c.level] }}" aria-label="{{ t.levels_full[c.level] }}">{{ t.levels[c.level] }}</span>{% endif %}{% if c.slides %} · <a href="{{ c.slides }}">{{ t.btn.slides }}</a>{% endif %}</li>
       {%- endfor %}
     </ul>
   </div>
