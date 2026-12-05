@@ -148,9 +148,8 @@
 
 - id: full-mediation-test
   section: wip
-  # alternative titles: "Slope-Restricted Full Mediation";
-  # "How Steeply Must Outcomes Respond? Testing Full Mediation with a Continuous Mediator"
-  title: "Testing Full Mediation with a Continuous Mediator"
+  # earlier titles: "Testing Full Mediation with a Continuous Mediator"; "Slope-Restricted Full Mediation"
+  title: "Full Mediation with a Continuous Mediator: A Slope-Restricted Test"
   coauthors: []
   status: wip
   links: {}
