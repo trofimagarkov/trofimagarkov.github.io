@@ -83,8 +83,8 @@
     code: ""
   teaser_hint: "earnings gap by age"
   figures:
-    - src: /img/gap-year-model-light.png?v=6
-      src_dark: /img/gap-year-model-dark.png?v=6
+    - src: /img/gap-year-model-light.png?v=7
+      src_dark: /img/gap-year-model-dark.png?v=7
       alt: "Model sketch of wage profiles with and without a gap year"
     - src: /img/gap-year-evidence-light.png
       src_dark: /img/gap-year-evidence-dark.png
