@@ -36,7 +36,7 @@
 
     - title:
         en: Graduate Teaching Assistant
-        ru: Ассистент преподавателя
+        ru: Учебный ассистент
         es: Ayudante de docencia
       unit:
         en: Adam Smith Business School
@@ -63,7 +63,7 @@
   roles:
     - title:
         en: Teaching Assistant
-        ru: Ассистент преподавателя
+        ru: Учебный ассистент
         es: Ayudante de docencia
       unit: {en: ""}
       from: "2019"

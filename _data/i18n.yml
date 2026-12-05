@@ -83,20 +83,20 @@ ru:
       Higher Education.
   advisors: "Научные руководители"
   job_market: "Я на академическом рынке труда %YEAR%."
-  working_papers: "Рабочие статьи"
+  working_papers: "Препринты"
   wip: "Текущие проекты"
   publications: "Публикации"
   more_research: "Подробнее об исследованиях →"
   with_word: "совместно с"
   and_word: "и"
-  status: {wip: "В работе", draft: "Рукопись доступна по запросу", submitted: "Направлена в журнал", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
-  btn: {jmp: "Job market paper", abstract: "Аннотация", cite: "Цитировать", copy: "Скопировать BibTeX", copied: "Скопировано", paper: "Статья", slides: "Слайды", code: "Код", appendix: "Приложение", presentations: "Выступления"}
+  status: {wip: "В работе", draft: "Рукопись доступна по запросу", submitted: "На рецензировании", rr: "Доработка по запросу журнала (R&R)", published: "Опубликована"}
+  btn: {jmp: "Job market paper", abstract: "Аннотация", cite: "Цитировать", copy: "Скопировать BibTeX", copied: "Скопировано", paper: "Статья", slides: "Слайды", code: "Код", appendix: "Приложение", presentations: "Доклады"}
   teaser: "Иллюстрация"
   research_title: "Исследования"
   teaching_title: "Преподавание"
   present: "н. в."
-  recognition: "Признание"
-  levels: {access: "Подгот.", ug: "Бак.", pg: "Маг."}
+  recognition: "Награды и достижения"
+  levels: {access: "Довуз.", ug: "Бак.", pg: "Маг."}
   theme: "Переключить светлую или тёмную тему"
   language: "Язык"
   footer: "Школа бизнеса имени Адама Смита, Университет Глазго"
