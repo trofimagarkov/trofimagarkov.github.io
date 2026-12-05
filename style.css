@@ -426,4 +426,3 @@ a.paper-title { color: var(--heading); }
 /* hover bridge so the pointer can travel from the button to the dropdown */
 .lang-menu ul::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
 
-.level-tag { cursor: help; }
