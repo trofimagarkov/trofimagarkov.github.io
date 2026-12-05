@@ -146,6 +146,29 @@
     to post-qualification admissions, with particular attention to students from disadvantaged
     backgrounds.
 
+- id: full-mediation-test
+  section: wip
+  # alternative titles: "Slope-Restricted Full Mediation";
+  # "How Steeply Must Outcomes Respond? Testing Full Mediation with a Continuous Mediator"
+  title: "Testing Full Mediation with a Continuous Mediator"
+  coauthors: []
+  status: wip
+  links: {}
+  presentations: []
+  abstract_short: >-
+    A test of whether a treatment works only through a continuous, possibly confounded mediator, and a
+    lower bound on how steep the outcome's response must be for that to hold.
+  abstract: >-
+    Does a randomised treatment affect an outcome only through a measured mediator? When the mediator
+    is continuous and may be confounded with the outcome, this hypothesis has no testable implications
+    on its own. I show that bounding how steeply each unit's outcome can respond to its own mediator
+    restores testable content: with a monotone first stage, the model is compatible with the data if
+    and only if the treated distribution dominates the control distribution in a coordinatewise order
+    after a rotation. I propose a test that learns where this ordering fails on one part of the sample
+    and checks the learned regions on the rest, with exact level in finite samples. Scanning the slope
+    bound gives an exact lower confidence bound on how strongly outcomes must respond to the mediator
+    for full mediation to survive.
+
 # ---------------- Hidden (not shown on the site) ----------------
 # Set hidden: false to bring any of these back.
 
