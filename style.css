@@ -427,3 +427,6 @@ a.paper-title { color: var(--heading); }
 .lang-menu ul::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
 
 .level-tag { cursor: default; }
+
+/* always reserve scrollbar space so the layout does not shift between short and long pages */
+html { scrollbar-gutter: stable; }
